@@ -1,0 +1,2634 @@
+{
+  "categories": [
+    "Matemática",
+    "Lógica",
+    "Texto",
+    "Busca e Referência",
+    "Data e Hora",
+    "Estatística",
+    "Financeiro",
+    "Informação",
+    "Exclusivo Google Sheets",
+    "Engenharia",
+    "Matriz Dinâmica"
+  ],
+  "category_i18n": {
+    "Matemática": {
+      "pt": "Matemática",
+      "en": "Math",
+      "es": "Matemáticas",
+      "fr": "Mathématiques"
+    },
+    "Lógica": {
+      "pt": "Lógica",
+      "en": "Logic",
+      "es": "Lógica",
+      "fr": "Logique"
+    },
+    "Texto": {
+      "pt": "Texto",
+      "en": "Text",
+      "es": "Texto",
+      "fr": "Texte"
+    },
+    "Busca e Referência": {
+      "pt": "Busca e Referência",
+      "en": "Lookup & Reference",
+      "es": "Búsqueda y Referencia",
+      "fr": "Recherche et Référence"
+    },
+    "Data e Hora": {
+      "pt": "Data e Hora",
+      "en": "Date & Time",
+      "es": "Fecha y Hora",
+      "fr": "Date et Heure"
+    },
+    "Estatística": {
+      "pt": "Estatística",
+      "en": "Statistical",
+      "es": "Estadística",
+      "fr": "Statistiques"
+    },
+    "Financeiro": {
+      "pt": "Financeiro",
+      "en": "Financial",
+      "es": "Financiero",
+      "fr": "Finance"
+    },
+    "Informação": {
+      "pt": "Informação",
+      "en": "Information",
+      "es": "Información",
+      "fr": "Information"
+    },
+    "Exclusivo Google Sheets": {
+      "pt": "Exclusivo Google Sheets",
+      "en": "Google Sheets Only",
+      "es": "Solo Google Sheets",
+      "fr": "Google Sheets uniquement"
+    },
+    "Engenharia": {
+      "pt": "Engenharia",
+      "en": "Engineering",
+      "es": "Ingeniería",
+      "fr": "Ingénierie"
+    },
+    "Matriz Dinâmica": {
+      "pt": "Matriz Dinâmica",
+      "en": "Dynamic Array",
+      "es": "Matriz Dinámica",
+      "fr": "Tableau Dynamique"
+    }
+  },
+  "functions": [
+    {
+      "id": "SUM",
+      "category": "Matemática",
+      "excel": "SUM",
+      "openoffice_pt": "SOMA",
+      "openoffice_es": "SUMA",
+      "openoffice_fr": "SOMME",
+      "google": "SUM",
+      "syntax": {
+        "excel": "=SUM(number1, [number2], ...)",
+        "openoffice_pt": "=SOMA(número1; [número2]; ...)",
+        "openoffice_es": "=SUMA(número1; [número2]; ...)",
+        "openoffice_fr": "=SOMME(nombre1; [nombre2]; ...)",
+        "google": "=SUM(value1, [value2], ...)"
+      },
+      "description": {
+        "pt": "Soma todos os números em um intervalo de células.",
+        "en": "Adds all numbers in a range of cells.",
+        "es": "Suma todos los números en un rango de celdas.",
+        "fr": "Additionne tous les nombres dans une plage de cellules."
+      },
+      "example": {
+        "pt": "=SOMA(A1:A10) — soma os valores de A1 até A10",
+        "en": "=SUM(A1:A10) — adds values from A1 to A10",
+        "es": "=SUMA(A1:A10) — suma los valores de A1 a A10",
+        "fr": "=SOMME(A1:A10) — additionne les valeurs de A1 à A10"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "SUM",
+        "SOMA",
+        "SUMA",
+        "SOMME"
+      ]
+    },
+    {
+      "id": "AVERAGE",
+      "category": "Matemática",
+      "excel": "AVERAGE",
+      "openoffice_pt": "MÉDIA",
+      "openoffice_es": "PROMEDIO",
+      "openoffice_fr": "MOYENNE",
+      "google": "AVERAGE",
+      "syntax": {
+        "excel": "=AVERAGE(number1, [number2], ...)",
+        "openoffice_pt": "=MÉDIA(número1; [número2]; ...)",
+        "openoffice_es": "=PROMEDIO(número1; [número2]; ...)",
+        "openoffice_fr": "=MOYENNE(nombre1; [nombre2]; ...)",
+        "google": "=AVERAGE(value1, [value2], ...)"
+      },
+      "description": {
+        "pt": "Retorna a média aritmética dos argumentos.",
+        "en": "Returns the arithmetic mean of its arguments.",
+        "es": "Devuelve la media aritmética de sus argumentos.",
+        "fr": "Renvoie la moyenne arithmétique de ses arguments."
+      },
+      "example": {
+        "pt": "=MÉDIA(B1:B20) — média dos valores em B1:B20",
+        "en": "=AVERAGE(B1:B20) — average of values in B1:B20",
+        "es": "=PROMEDIO(B1:B20) — promedio de valores en B1:B20",
+        "fr": "=MOYENNE(B1:B20) — moyenne des valeurs en B1:B20"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "AVERAGE",
+        "MÉDIA",
+        "PROMEDIO",
+        "MOYENNE"
+      ]
+    },
+    {
+      "id": "MAX",
+      "category": "Matemática",
+      "excel": "MAX",
+      "openoffice_pt": "MÁXIMO",
+      "openoffice_es": "MAX",
+      "openoffice_fr": "MAX",
+      "google": "MAX",
+      "syntax": {
+        "excel": "=MAX(number1, [number2], ...)",
+        "openoffice_pt": "=MÁXIMO(número1; [número2]; ...)",
+        "openoffice_es": "=MAX(número1; [número2]; ...)",
+        "openoffice_fr": "=MAX(nombre1; [nombre2]; ...)",
+        "google": "=MAX(value1, [value2], ...)"
+      },
+      "description": {
+        "pt": "Retorna o maior valor de um conjunto de valores.",
+        "en": "Returns the maximum value in a set of values.",
+        "es": "Devuelve el valor máximo de un conjunto de valores.",
+        "fr": "Renvoie la valeur maximale d'un ensemble de valeurs."
+      },
+      "example": {
+        "pt": "=MÁXIMO(C1:C50) — maior valor em C1:C50",
+        "en": "=MAX(C1:C50) — largest value in C1:C50",
+        "es": "=MAX(C1:C50) — valor máximo en C1:C50",
+        "fr": "=MAX(C1:C50) — valeur maximale en C1:C50"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "MAX",
+        "MÁXIMO"
+      ]
+    },
+    {
+      "id": "MIN",
+      "category": "Matemática",
+      "excel": "MIN",
+      "openoffice_pt": "MÍNIMO",
+      "openoffice_es": "MIN",
+      "openoffice_fr": "MIN",
+      "google": "MIN",
+      "syntax": {
+        "excel": "=MIN(number1, [number2], ...)",
+        "openoffice_pt": "=MÍNIMO(número1; [número2]; ...)",
+        "openoffice_es": "=MIN(número1; [número2]; ...)",
+        "openoffice_fr": "=MIN(nombre1; [nombre2]; ...)",
+        "google": "=MIN(value1, [value2], ...)"
+      },
+      "description": {
+        "pt": "Retorna o menor valor de um conjunto de valores.",
+        "en": "Returns the minimum value in a set of values.",
+        "es": "Devuelve el valor mínimo de un conjunto de valores.",
+        "fr": "Renvoie la valeur minimale d'un ensemble de valeurs."
+      },
+      "example": {
+        "pt": "=MÍNIMO(C1:C50) — menor valor em C1:C50",
+        "en": "=MIN(C1:C50) — smallest value in C1:C50",
+        "es": "=MIN(C1:C50) — valor mínimo en C1:C50",
+        "fr": "=MIN(C1:C50) — valeur minimale en C1:C50"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "MIN",
+        "MÍNIMO"
+      ]
+    },
+    {
+      "id": "ROUND",
+      "category": "Matemática",
+      "excel": "ROUND",
+      "openoffice_pt": "ARRED",
+      "openoffice_es": "REDONDEAR",
+      "openoffice_fr": "ARRONDI",
+      "google": "ROUND",
+      "syntax": {
+        "excel": "=ROUND(number, num_digits)",
+        "openoffice_pt": "=ARRED(número; núm_dígitos)",
+        "openoffice_es": "=REDONDEAR(número; núm_dígitos)",
+        "openoffice_fr": "=ARRONDI(nombre; no_chiffres)",
+        "google": "=ROUND(value, places)"
+      },
+      "description": {
+        "pt": "Arredonda um número para um número especificado de dígitos.",
+        "en": "Rounds a number to a specified number of digits.",
+        "es": "Redondea un número a un número especificado de dígitos.",
+        "fr": "Arrondit un nombre à un nombre de chiffres spécifié."
+      },
+      "example": {
+        "pt": "=ARRED(3.14159; 2) → 3.14",
+        "en": "=ROUND(3.14159, 2) → 3.14",
+        "es": "=REDONDEAR(3.14159; 2) → 3.14",
+        "fr": "=ARRONDI(3.14159; 2) → 3,14"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "ROUND",
+        "ARRED",
+        "REDONDEAR",
+        "ARRONDI"
+      ]
+    },
+    {
+      "id": "ABS",
+      "category": "Matemática",
+      "excel": "ABS",
+      "openoffice_pt": "ABS",
+      "openoffice_es": "ABS",
+      "openoffice_fr": "ABS",
+      "google": "ABS",
+      "syntax": {
+        "excel": "=ABS(number)",
+        "openoffice_pt": "=ABS(número)",
+        "openoffice_es": "=ABS(número)",
+        "openoffice_fr": "=ABS(nombre)",
+        "google": "=ABS(value)"
+      },
+      "description": {
+        "pt": "Retorna o valor absoluto de um número (sem sinal).",
+        "en": "Returns the absolute value of a number (without sign).",
+        "es": "Devuelve el valor absoluto de un número (sin signo).",
+        "fr": "Renvoie la valeur absolue d'un nombre (sans signe)."
+      },
+      "example": {
+        "pt": "=ABS(-15) → 15",
+        "en": "=ABS(-15) → 15",
+        "es": "=ABS(-15) → 15",
+        "fr": "=ABS(-15) → 15"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "ABS"
+      ]
+    },
+    {
+      "id": "SQRT",
+      "category": "Matemática",
+      "excel": "SQRT",
+      "openoffice_pt": "RAIZ",
+      "openoffice_es": "RAIZ",
+      "openoffice_fr": "RACINE",
+      "google": "SQRT",
+      "syntax": {
+        "excel": "=SQRT(number)",
+        "openoffice_pt": "=RAIZ(número)",
+        "openoffice_es": "=RAIZ(número)",
+        "openoffice_fr": "=RACINE(nombre)",
+        "google": "=SQRT(value)"
+      },
+      "description": {
+        "pt": "Retorna a raiz quadrada de um número.",
+        "en": "Returns the square root of a number.",
+        "es": "Devuelve la raíz cuadrada de un número.",
+        "fr": "Renvoie la racine carrée d'un nombre."
+      },
+      "example": {
+        "pt": "=RAIZ(16) → 4",
+        "en": "=SQRT(16) → 4",
+        "es": "=RAIZ(16) → 4",
+        "fr": "=RACINE(16) → 4"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "SQRT",
+        "RAIZ",
+        "RACINE"
+      ]
+    },
+    {
+      "id": "POWER",
+      "category": "Matemática",
+      "excel": "POWER",
+      "openoffice_pt": "POTÊNCIA",
+      "openoffice_es": "POTENCIA",
+      "openoffice_fr": "PUISSANCE",
+      "google": "POWER",
+      "syntax": {
+        "excel": "=POWER(number, power)",
+        "openoffice_pt": "=POTÊNCIA(número; potência)",
+        "openoffice_es": "=POTENCIA(número; potencia)",
+        "openoffice_fr": "=PUISSANCE(nombre; puissance)",
+        "google": "=POWER(base, exponent)"
+      },
+      "description": {
+        "pt": "Retorna o resultado de um número elevado a uma potência.",
+        "en": "Returns the result of a number raised to a power.",
+        "es": "Devuelve el resultado de un número elevado a una potencia.",
+        "fr": "Renvoie le résultat d'un nombre élevé à une puissance."
+      },
+      "example": {
+        "pt": "=POTÊNCIA(2; 10) → 1024",
+        "en": "=POWER(2, 10) → 1024",
+        "es": "=POTENCIA(2; 10) → 1024",
+        "fr": "=PUISSANCE(2; 10) → 1024"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "POWER",
+        "POTÊNCIA",
+        "POTENCIA",
+        "PUISSANCE"
+      ]
+    },
+    {
+      "id": "MOD",
+      "category": "Matemática",
+      "excel": "MOD",
+      "openoffice_pt": "MOD",
+      "openoffice_es": "RESIDUO",
+      "openoffice_fr": "MOD",
+      "google": "MOD",
+      "syntax": {
+        "excel": "=MOD(number, divisor)",
+        "openoffice_pt": "=MOD(número; divisor)",
+        "openoffice_es": "=RESIDUO(número; divisor)",
+        "openoffice_fr": "=MOD(nombre; diviseur)",
+        "google": "=MOD(dividend, divisor)"
+      },
+      "description": {
+        "pt": "Retorna o resto de uma divisão.",
+        "en": "Returns the remainder after division.",
+        "es": "Devuelve el residuo de una división.",
+        "fr": "Renvoie le reste d'une division."
+      },
+      "example": {
+        "pt": "=MOD(10; 3) → 1",
+        "en": "=MOD(10, 3) → 1",
+        "es": "=RESIDUO(10; 3) → 1",
+        "fr": "=MOD(10; 3) → 1"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "MOD",
+        "RESIDUO"
+      ]
+    },
+    {
+      "id": "INT",
+      "category": "Matemática",
+      "excel": "INT",
+      "openoffice_pt": "INT",
+      "openoffice_es": "ENTERO",
+      "openoffice_fr": "ENT",
+      "google": "INT",
+      "syntax": {
+        "excel": "=INT(number)",
+        "openoffice_pt": "=INT(número)",
+        "openoffice_es": "=ENTERO(número)",
+        "openoffice_fr": "=ENT(nombre)",
+        "google": "=INT(value)"
+      },
+      "description": {
+        "pt": "Arredonda um número para baixo até o inteiro mais próximo.",
+        "en": "Rounds a number down to the nearest integer.",
+        "es": "Redondea un número hacia abajo al entero más cercano.",
+        "fr": "Arrondit un nombre à l'entier inférieur le plus proche."
+      },
+      "example": {
+        "pt": "=INT(3.9) → 3",
+        "en": "=INT(3.9) → 3",
+        "es": "=ENTERO(3.9) → 3",
+        "fr": "=ENT(3,9) → 3"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "INT",
+        "ENTERO",
+        "ENT"
+      ]
+    },
+    {
+      "id": "IF",
+      "category": "Lógica",
+      "excel": "IF",
+      "openoffice_pt": "SE",
+      "openoffice_es": "SI",
+      "openoffice_fr": "SI",
+      "google": "IF",
+      "syntax": {
+        "excel": "=IF(condition, value_if_true, value_if_false)",
+        "openoffice_pt": "=SE(condição; valor_verdadeiro; valor_falso)",
+        "openoffice_es": "=SI(condición; valor_si_verdadero; valor_si_falso)",
+        "openoffice_fr": "=SI(condition; valeur_si_vrai; valeur_si_faux)",
+        "google": "=IF(condition, value_if_true, value_if_false)"
+      },
+      "description": {
+        "pt": "Retorna um valor se a condição for verdadeira e outro se for falsa.",
+        "en": "Returns one value if a condition is true, another if false.",
+        "es": "Devuelve un valor si la condición es verdadera y otro si es falsa.",
+        "fr": "Renvoie une valeur si la condition est vraie, une autre si elle est fausse."
+      },
+      "example": {
+        "pt": "=SE(A1>10; \"Aprovado\"; \"Reprovado\")",
+        "en": "=IF(A1>10, \"Pass\", \"Fail\")",
+        "es": "=SI(A1>10; \"Aprobado\"; \"Reprobado\")",
+        "fr": "=SI(A1>10; \"Réussi\"; \"Échoué\")"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "IF",
+        "SE",
+        "SI"
+      ]
+    },
+    {
+      "id": "AND",
+      "category": "Lógica",
+      "excel": "AND",
+      "openoffice_pt": "E",
+      "openoffice_es": "Y",
+      "openoffice_fr": "ET",
+      "google": "AND",
+      "syntax": {
+        "excel": "=AND(cond1, [cond2], ...)",
+        "openoffice_pt": "=E(condição1; [condição2]; ...)",
+        "openoffice_es": "=Y(condición1; [condición2]; ...)",
+        "openoffice_fr": "=ET(condition1; [condition2]; ...)",
+        "google": "=AND(cond1, [cond2], ...)"
+      },
+      "description": {
+        "pt": "Retorna VERDADEIRO se todos os argumentos forem verdadeiros.",
+        "en": "Returns TRUE if all arguments are true.",
+        "es": "Devuelve VERDADERO si todos los argumentos son verdaderos.",
+        "fr": "Renvoie VRAI si tous les arguments sont vrais."
+      },
+      "example": {
+        "pt": "=E(A1>0; B1<100)",
+        "en": "=AND(A1>0, B1<100)",
+        "es": "=Y(A1>0; B1<100)",
+        "fr": "=ET(A1>0; B1<100)"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "AND",
+        "E",
+        "Y",
+        "ET"
+      ]
+    },
+    {
+      "id": "OR",
+      "category": "Lógica",
+      "excel": "OR",
+      "openoffice_pt": "OU",
+      "openoffice_es": "O",
+      "openoffice_fr": "OU",
+      "google": "OR",
+      "syntax": {
+        "excel": "=OR(cond1, [cond2], ...)",
+        "openoffice_pt": "=OU(condição1; [condição2]; ...)",
+        "openoffice_es": "=O(condición1; [condición2]; ...)",
+        "openoffice_fr": "=OU(condition1; [condition2]; ...)",
+        "google": "=OR(cond1, [cond2], ...)"
+      },
+      "description": {
+        "pt": "Retorna VERDADEIRO se ao menos um argumento for verdadeiro.",
+        "en": "Returns TRUE if at least one argument is true.",
+        "es": "Devuelve VERDADERO si al menos un argumento es verdadero.",
+        "fr": "Renvoie VRAI si au moins un argument est vrai."
+      },
+      "example": {
+        "pt": "=OU(A1=\"Sim\"; B1=\"Sim\")",
+        "en": "=OR(A1=\"Yes\", B1=\"Yes\")",
+        "es": "=O(A1=\"Sí\"; B1=\"Sí\")",
+        "fr": "=OU(A1=\"Oui\"; B1=\"Oui\")"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "OR",
+        "OU",
+        "O"
+      ]
+    },
+    {
+      "id": "NOT",
+      "category": "Lógica",
+      "excel": "NOT",
+      "openoffice_pt": "NÃO",
+      "openoffice_es": "NO",
+      "openoffice_fr": "NON",
+      "google": "NOT",
+      "syntax": {
+        "excel": "=NOT(condition)",
+        "openoffice_pt": "=NÃO(condição)",
+        "openoffice_es": "=NO(condición)",
+        "openoffice_fr": "=NON(condition)",
+        "google": "=NOT(condition)"
+      },
+      "description": {
+        "pt": "Inverte o valor lógico do argumento.",
+        "en": "Reverses the logical value of its argument.",
+        "es": "Invierte el valor lógico de su argumento.",
+        "fr": "Inverse la valeur logique de son argument."
+      },
+      "example": {
+        "pt": "=NÃO(ÉCÉL.VAZIA(A1))",
+        "en": "=NOT(ISBLANK(A1))",
+        "es": "=NO(ESBLANCO(A1))",
+        "fr": "=NON(ESTVIDE(A1))"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "NOT",
+        "NÃO",
+        "NO",
+        "NON"
+      ]
+    },
+    {
+      "id": "IFERROR",
+      "category": "Lógica",
+      "excel": "IFERROR",
+      "openoffice_pt": "SEERRO",
+      "openoffice_es": "SI.ERROR",
+      "openoffice_fr": "SIERREUR",
+      "google": "IFERROR",
+      "syntax": {
+        "excel": "=IFERROR(value, value_if_error)",
+        "openoffice_pt": "=SEERRO(valor; valor_se_erro)",
+        "openoffice_es": "=SI.ERROR(valor; valor_si_error)",
+        "openoffice_fr": "=SIERREUR(valeur; valeur_si_erreur)",
+        "google": "=IFERROR(value, value_if_error)"
+      },
+      "description": {
+        "pt": "Retorna um valor alternativo se a fórmula resultar em erro.",
+        "en": "Returns an alternative value if a formula results in an error.",
+        "es": "Devuelve un valor alternativo si la fórmula resulta en error.",
+        "fr": "Renvoie une valeur alternative si la formule génère une erreur."
+      },
+      "example": {
+        "pt": "=SEERRO(A1/B1; 0)",
+        "en": "=IFERROR(A1/B1, 0)",
+        "es": "=SI.ERROR(A1/B1; 0)",
+        "fr": "=SIERREUR(A1/B1; 0)"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "IFERROR",
+        "SEERRO",
+        "SI.ERROR",
+        "SIERREUR"
+      ]
+    },
+    {
+      "id": "IFS",
+      "category": "Lógica",
+      "excel": "IFS",
+      "openoffice_pt": "SES",
+      "openoffice_es": "SI.CONJUNTO",
+      "openoffice_fr": "SI.CONDITIONS",
+      "google": "IFS",
+      "syntax": {
+        "excel": "=IFS(cond1, val1, [cond2, val2], ...)",
+        "openoffice_pt": "=SES(cond1; val1; [cond2; val2]; ...)",
+        "openoffice_es": "=SI.CONJUNTO(cond1; val1; [cond2; val2]; ...)",
+        "openoffice_fr": "=SI.CONDITIONS(cond1; val1; [cond2; val2]; ...)",
+        "google": "=IFS(cond1, val1, [cond2, val2], ...)"
+      },
+      "description": {
+        "pt": "Verifica múltiplas condições e retorna o valor da primeira verdadeira. Substitui SE aninhados.",
+        "en": "Checks multiple conditions and returns the value for the first true one. Replaces nested IFs.",
+        "es": "Verifica múltiples condiciones y devuelve el valor de la primera verdadera. Reemplaza SI anidados.",
+        "fr": "Vérifie plusieurs conditions et renvoie la valeur de la première vraie. Remplace les SI imbriqués."
+      },
+      "example": {
+        "pt": "=SES(A1>=9;\"A\"; A1>=7;\"B\"; A1>=5;\"C\"; VERDADEIRO;\"D\")",
+        "en": "=IFS(A1>=9,\"A\", A1>=7,\"B\", A1>=5,\"C\", TRUE,\"D\")",
+        "es": "=SI.CONJUNTO(A1>=9;\"A\"; A1>=7;\"B\"; A1>=5;\"C\"; VERDADERO;\"D\")",
+        "fr": "=SI.CONDITIONS(A1>=9;\"A\"; A1>=7;\"B\"; A1>=5;\"C\"; VRAI;\"D\")"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "IFS",
+        "SES",
+        "SI.CONJUNTO",
+        "SI.CONDITIONS"
+      ]
+    },
+    {
+      "id": "VLOOKUP",
+      "category": "Busca e Referência",
+      "excel": "VLOOKUP",
+      "openoffice_pt": "PROCV",
+      "openoffice_es": "BUSCARV",
+      "openoffice_fr": "RECHERCHEV",
+      "google": "VLOOKUP",
+      "syntax": {
+        "excel": "=VLOOKUP(lookup_value, table_array, col_index, [range_lookup])",
+        "openoffice_pt": "=PROCV(valor_procurado; matriz_tabela; núm_índice_coluna; [procurar_intervalo])",
+        "openoffice_es": "=BUSCARV(valor_buscado; matriz_tabla; indicador_columnas; [ordenado])",
+        "openoffice_fr": "=RECHERCHEV(valeur_cherchée; tableau; no_index_col; [valeur_proche])",
+        "google": "=VLOOKUP(search_key, range, index, [is_sorted])"
+      },
+      "description": {
+        "pt": "Busca um valor na primeira coluna de uma tabela e retorna um valor na mesma linha de outra coluna.",
+        "en": "Searches the first column of a table for a value and returns a value in the same row from another column.",
+        "es": "Busca un valor en la primera columna de una tabla y devuelve un valor en la misma fila de otra columna.",
+        "fr": "Recherche une valeur dans la première colonne d'un tableau et renvoie une valeur sur la même ligne d'une autre colonne."
+      },
+      "example": {
+        "pt": "=PROCV(A2; $D$2:$F$100; 2; FALSO) — busca exata",
+        "en": "=VLOOKUP(A2, $D$2:$F$100, 2, FALSE) — exact match",
+        "es": "=BUSCARV(A2; $D$2:$F$100; 2; FALSO) — búsqueda exacta",
+        "fr": "=RECHERCHEV(A2; $D$2:$F$100; 2; FAUX) — correspondance exacte"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "VLOOKUP",
+        "PROCV",
+        "BUSCARV",
+        "RECHERCHEV"
+      ]
+    },
+    {
+      "id": "HLOOKUP",
+      "category": "Busca e Referência",
+      "excel": "HLOOKUP",
+      "openoffice_pt": "PROCH",
+      "openoffice_es": "BUSCARH",
+      "openoffice_fr": "RECHERCHEH",
+      "google": "HLOOKUP",
+      "syntax": {
+        "excel": "=HLOOKUP(lookup_value, table_array, row_index, [range_lookup])",
+        "openoffice_pt": "=PROCH(valor; matriz; núm_linha; [intervalo])",
+        "openoffice_es": "=BUSCARH(valor; matriz; indicador_fila; [ordenado])",
+        "openoffice_fr": "=RECHERCHEH(valeur; tableau; no_ligne; [approx])",
+        "google": "=HLOOKUP(search_key, range, index, [is_sorted])"
+      },
+      "description": {
+        "pt": "Como PROCV mas busca na primeira linha (horizontal) em vez da primeira coluna.",
+        "en": "Like VLOOKUP but searches the first row (horizontal) instead of the first column.",
+        "es": "Como BUSCARV pero busca en la primera fila en lugar de la primera columna.",
+        "fr": "Comme RECHERCHEV mais cherche dans la première ligne au lieu de la première colonne."
+      },
+      "example": {
+        "pt": "=PROCH(\"Jan\"; A1:M3; 2; FALSO)",
+        "en": "=HLOOKUP(\"Jan\", A1:M3, 2, FALSE)",
+        "es": "=BUSCARH(\"Ene\"; A1:M3; 2; FALSO)",
+        "fr": "=RECHERCHEH(\"Jan\"; A1:M3; 2; FAUX)"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "HLOOKUP",
+        "PROCH",
+        "BUSCARH",
+        "RECHERCHEH"
+      ]
+    },
+    {
+      "id": "INDEX",
+      "category": "Busca e Referência",
+      "excel": "INDEX",
+      "openoffice_pt": "ÍNDICE",
+      "openoffice_es": "INDICE",
+      "openoffice_fr": "INDEX",
+      "google": "INDEX",
+      "syntax": {
+        "excel": "=INDEX(array, row_num, [col_num])",
+        "openoffice_pt": "=ÍNDICE(matriz; núm_linha; [núm_coluna])",
+        "openoffice_es": "=INDICE(matriz; núm_fila; [núm_columna])",
+        "openoffice_fr": "=INDEX(tableau; no_ligne; [no_colonne])",
+        "google": "=INDEX(reference, row, column)"
+      },
+      "description": {
+        "pt": "Retorna o valor de uma célula em uma posição específica de um intervalo.",
+        "en": "Returns the value of a cell at a specific position in a range.",
+        "es": "Devuelve el valor de una celda en una posición específica de un rango.",
+        "fr": "Renvoie la valeur d'une cellule à une position spécifique d'une plage."
+      },
+      "example": {
+        "pt": "=ÍNDICE(A1:D10; 3; 2) — valor na linha 3, coluna 2",
+        "en": "=INDEX(A1:D10, 3, 2) — value at row 3, column 2",
+        "es": "=INDICE(A1:D10; 3; 2) — valor en fila 3, columna 2",
+        "fr": "=INDEX(A1:D10; 3; 2) — valeur à la ligne 3, colonne 2"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "INDEX",
+        "ÍNDICE",
+        "INDICE"
+      ]
+    },
+    {
+      "id": "MATCH",
+      "category": "Busca e Referência",
+      "excel": "MATCH",
+      "openoffice_pt": "CORRESP",
+      "openoffice_es": "COINCIDIR",
+      "openoffice_fr": "EQUIV",
+      "google": "MATCH",
+      "syntax": {
+        "excel": "=MATCH(lookup_value, lookup_array, [match_type])",
+        "openoffice_pt": "=CORRESP(valor_procurado; matriz_procurada; [tipo])",
+        "openoffice_es": "=COINCIDIR(valor_buscado; matriz_buscada; [tipo])",
+        "openoffice_fr": "=EQUIV(valeur_cherchée; tableau_recherche; [type])",
+        "google": "=MATCH(search_key, range, [search_type])"
+      },
+      "description": {
+        "pt": "Retorna a posição relativa de um valor em um intervalo. Muito usado com ÍNDICE.",
+        "en": "Returns the relative position of a value in a range. Widely used with INDEX.",
+        "es": "Devuelve la posición relativa de un valor en un rango. Muy usado con INDICE.",
+        "fr": "Renvoie la position relative d'une valeur dans une plage. Très utilisé avec INDEX."
+      },
+      "example": {
+        "pt": "=CORRESP(\"João\"; A1:A50; 0) — posição exata",
+        "en": "=MATCH(\"John\", A1:A50, 0) — exact position",
+        "es": "=COINCIDIR(\"Juan\"; A1:A50; 0) — posición exacta",
+        "fr": "=EQUIV(\"Jean\"; A1:A50; 0) — position exacte"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "MATCH",
+        "CORRESP",
+        "COINCIDIR",
+        "EQUIV"
+      ]
+    },
+    {
+      "id": "XLOOKUP",
+      "category": "Busca e Referência",
+      "excel": "XLOOKUP",
+      "openoffice_pt": "— (não disponível)",
+      "openoffice_es": "— (no disponible)",
+      "openoffice_fr": "— (non disponible)",
+      "google": "XLOOKUP",
+      "syntax": {
+        "excel": "=XLOOKUP(lookup_value, lookup_array, return_array, [if_not_found])",
+        "openoffice_pt": "Não disponível. Use =ÍNDICE(CORRESP())",
+        "openoffice_es": "No disponible. Use =INDICE(COINCIDIR())",
+        "openoffice_fr": "Non disponible. Utilisez =INDEX(EQUIV())",
+        "google": "=XLOOKUP(search_key, lookup_range, result_range, [missing_value])"
+      },
+      "description": {
+        "pt": "Versão moderna e mais poderosa do PROCV. Busca em qualquer direção. Não disponível no OpenOffice.",
+        "en": "Modern powerful version of VLOOKUP. Searches in any direction. Not available in OpenOffice.",
+        "es": "Versión moderna y más potente de BUSCARV. No disponible en OpenOffice.",
+        "fr": "Version moderne de RECHERCHEV. Pas disponible dans OpenOffice."
+      },
+      "example": {
+        "pt": "=XLOOKUP(A2; D2:D100; E2:E100; \"Não encontrado\")",
+        "en": "=XLOOKUP(A2, D2:D100, E2:E100, \"Not found\")",
+        "es": "=XLOOKUP(A2; D2:D100; E2:E100; \"No encontrado\")",
+        "fr": "=XLOOKUP(A2; D2:D100; E2:E100; \"Non trouvé\")"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "openoffice_available": false,
+      "aliases": [
+        "XLOOKUP"
+      ]
+    },
+    {
+      "id": "LEFT",
+      "category": "Texto",
+      "excel": "LEFT",
+      "openoffice_pt": "ESQUERDA",
+      "openoffice_es": "IZQUIERDA",
+      "openoffice_fr": "GAUCHE",
+      "google": "LEFT",
+      "syntax": {
+        "excel": "=LEFT(text, [num_chars])",
+        "openoffice_pt": "=ESQUERDA(texto; [núm_caract])",
+        "openoffice_es": "=IZQUIERDA(texto; [núm_caract])",
+        "openoffice_fr": "=GAUCHE(texte; [no_caract])",
+        "google": "=LEFT(string, [n])"
+      },
+      "description": {
+        "pt": "Retorna os primeiros N caracteres de uma string.",
+        "en": "Returns the first N characters from a text string.",
+        "es": "Devuelve los primeros N caracteres de una cadena.",
+        "fr": "Renvoie les N premiers caractères d'une chaîne."
+      },
+      "example": {
+        "pt": "=ESQUERDA(\"Brasil\"; 3) → \"Bra\"",
+        "en": "=LEFT(\"Brazil\", 3) → \"Bra\"",
+        "es": "=IZQUIERDA(\"Brasil\"; 3) → \"Bra\"",
+        "fr": "=GAUCHE(\"Brésil\"; 3) → \"Bré\""
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "LEFT",
+        "ESQUERDA",
+        "IZQUIERDA",
+        "GAUCHE"
+      ]
+    },
+    {
+      "id": "RIGHT",
+      "category": "Texto",
+      "excel": "RIGHT",
+      "openoffice_pt": "DIREITA",
+      "openoffice_es": "DERECHA",
+      "openoffice_fr": "DROITE",
+      "google": "RIGHT",
+      "syntax": {
+        "excel": "=RIGHT(text, [num_chars])",
+        "openoffice_pt": "=DIREITA(texto; [núm_caract])",
+        "openoffice_es": "=DERECHA(texto; [núm_caract])",
+        "openoffice_fr": "=DROITE(texte; [no_caract])",
+        "google": "=RIGHT(string, [n])"
+      },
+      "description": {
+        "pt": "Retorna os últimos N caracteres de uma string.",
+        "en": "Returns the last N characters from a text string.",
+        "es": "Devuelve los últimos N caracteres de una cadena.",
+        "fr": "Renvoie les N derniers caractères d'une chaîne."
+      },
+      "example": {
+        "pt": "=DIREITA(\"Brasil\"; 3) → \"sil\"",
+        "en": "=RIGHT(\"Brazil\", 3) → \"zil\"",
+        "es": "=DERECHA(\"Brasil\"; 3) → \"sil\"",
+        "fr": "=DROITE(\"Brésil\"; 3) → \"sil\""
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "RIGHT",
+        "DIREITA",
+        "DERECHA",
+        "DROITE"
+      ]
+    },
+    {
+      "id": "MID",
+      "category": "Texto",
+      "excel": "MID",
+      "openoffice_pt": "EXT.TEXTO",
+      "openoffice_es": "EXTRAE",
+      "openoffice_fr": "STXT",
+      "google": "MID",
+      "syntax": {
+        "excel": "=MID(text, start_num, num_chars)",
+        "openoffice_pt": "=EXT.TEXTO(texto; núm_inicial; núm_caract)",
+        "openoffice_es": "=EXTRAE(texto; posición_inicial; núm_caract)",
+        "openoffice_fr": "=STXT(texte; no_départ; no_caract)",
+        "google": "=MID(string, starting_at, length)"
+      },
+      "description": {
+        "pt": "Extrai N caracteres de uma string a partir de uma posição.",
+        "en": "Extracts N characters from a string starting at a position.",
+        "es": "Extrae N caracteres de una cadena a partir de una posición.",
+        "fr": "Extrait N caractères d'une chaîne à partir d'une position."
+      },
+      "example": {
+        "pt": "=EXT.TEXTO(\"São Paulo\"; 5; 5) → \"Paulo\"",
+        "en": "=MID(\"New York\"; 5; 4) → \"York\"",
+        "es": "=EXTRAE(\"São Paulo\"; 5; 5) → \"Paulo\"",
+        "fr": "=STXT(\"São Paulo\"; 5; 5) → \"Paulo\""
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "MID",
+        "EXT.TEXTO",
+        "EXTRAE",
+        "STXT"
+      ]
+    },
+    {
+      "id": "LEN",
+      "category": "Texto",
+      "excel": "LEN",
+      "openoffice_pt": "NÚM.CARACT",
+      "openoffice_es": "LARGO",
+      "openoffice_fr": "NBCAR",
+      "google": "LEN",
+      "syntax": {
+        "excel": "=LEN(text)",
+        "openoffice_pt": "=NÚM.CARACT(texto)",
+        "openoffice_es": "=LARGO(texto)",
+        "openoffice_fr": "=NBCAR(texte)",
+        "google": "=LEN(text)"
+      },
+      "description": {
+        "pt": "Retorna o número de caracteres em uma string.",
+        "en": "Returns the number of characters in a text string.",
+        "es": "Devuelve el número de caracteres en una cadena.",
+        "fr": "Renvoie le nombre de caractères dans une chaîne."
+      },
+      "example": {
+        "pt": "=NÚM.CARACT(\"São Paulo\") → 9",
+        "en": "=LEN(\"New York\") → 8",
+        "es": "=LARGO(\"São Paulo\") → 9",
+        "fr": "=NBCAR(\"São Paulo\") → 9"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "LEN",
+        "NÚM.CARACT",
+        "LARGO",
+        "NBCAR"
+      ]
+    },
+    {
+      "id": "UPPER",
+      "category": "Texto",
+      "excel": "UPPER",
+      "openoffice_pt": "MAIÚSCULA",
+      "openoffice_es": "MAYUSC",
+      "openoffice_fr": "MAJUSCULE",
+      "google": "UPPER",
+      "syntax": {
+        "excel": "=UPPER(text)",
+        "openoffice_pt": "=MAIÚSCULA(texto)",
+        "openoffice_es": "=MAYUSC(texto)",
+        "openoffice_fr": "=MAJUSCULE(texte)",
+        "google": "=UPPER(text)"
+      },
+      "description": {
+        "pt": "Converte todas as letras para maiúsculas.",
+        "en": "Converts all letters to uppercase.",
+        "es": "Convierte todas las letras a mayúsculas.",
+        "fr": "Convertit toutes les lettres en majuscules."
+      },
+      "example": {
+        "pt": "=MAIÚSCULA(\"brasil\") → \"BRASIL\"",
+        "en": "=UPPER(\"brazil\") → \"BRAZIL\"",
+        "es": "=MAYUSC(\"brasil\") → \"BRASIL\"",
+        "fr": "=MAJUSCULE(\"brésil\") → \"BRÉSIL\""
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "UPPER",
+        "MAIÚSCULA",
+        "MAYUSC",
+        "MAJUSCULE"
+      ]
+    },
+    {
+      "id": "LOWER",
+      "category": "Texto",
+      "excel": "LOWER",
+      "openoffice_pt": "MINÚSCULA",
+      "openoffice_es": "MINUSC",
+      "openoffice_fr": "MINUSCULE",
+      "google": "LOWER",
+      "syntax": {
+        "excel": "=LOWER(text)",
+        "openoffice_pt": "=MINÚSCULA(texto)",
+        "openoffice_es": "=MINUSC(texto)",
+        "openoffice_fr": "=MINUSCULE(texte)",
+        "google": "=LOWER(text)"
+      },
+      "description": {
+        "pt": "Converte todas as letras para minúsculas.",
+        "en": "Converts all letters to lowercase.",
+        "es": "Convierte todas las letras a minúsculas.",
+        "fr": "Convertit toutes les lettres en minuscules."
+      },
+      "example": {
+        "pt": "=MINÚSCULA(\"BRASIL\") → \"brasil\"",
+        "en": "=LOWER(\"BRAZIL\") → \"brazil\"",
+        "es": "=MINUSC(\"BRASIL\") → \"brasil\"",
+        "fr": "=MINUSCULE(\"BRÉSIL\") → \"brésil\""
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "LOWER",
+        "MINÚSCULA",
+        "MINUSC",
+        "MINUSCULE"
+      ]
+    },
+    {
+      "id": "TRIM",
+      "category": "Texto",
+      "excel": "TRIM",
+      "openoffice_pt": "ARRUMAR",
+      "openoffice_es": "ESPACIOS",
+      "openoffice_fr": "SUPPRESPACE",
+      "google": "TRIM",
+      "syntax": {
+        "excel": "=TRIM(text)",
+        "openoffice_pt": "=ARRUMAR(texto)",
+        "openoffice_es": "=ESPACIOS(texto)",
+        "openoffice_fr": "=SUPPRESPACE(texte)",
+        "google": "=TRIM(text)"
+      },
+      "description": {
+        "pt": "Remove espaços extras. Mantém espaço simples entre palavras.",
+        "en": "Removes extra spaces. Keeps single spaces between words.",
+        "es": "Elimina espacios adicionales. Conserva espacio simple entre palabras.",
+        "fr": "Supprime les espaces supplémentaires. Conserve un espace simple entre les mots."
+      },
+      "example": {
+        "pt": "=ARRUMAR(\"  São   Paulo  \") → \"São Paulo\"",
+        "en": "=TRIM(\"  New   York  \") → \"New York\"",
+        "es": "=ESPACIOS(\"  São   Paulo  \") → \"São Paulo\"",
+        "fr": "=SUPPRESPACE(\"  São   Paulo  \") → \"São Paulo\""
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "TRIM",
+        "ARRUMAR",
+        "ESPACIOS",
+        "SUPPRESPACE"
+      ]
+    },
+    {
+      "id": "CONCATENATE",
+      "category": "Texto",
+      "excel": "CONCATENATE",
+      "openoffice_pt": "CONCATENAR",
+      "openoffice_es": "CONCATENAR",
+      "openoffice_fr": "CONCATENER",
+      "google": "CONCATENATE",
+      "syntax": {
+        "excel": "=CONCATENATE(text1, [text2], ...)",
+        "openoffice_pt": "=CONCATENAR(texto1; [texto2]; ...)",
+        "openoffice_es": "=CONCATENAR(texto1; [texto2]; ...)",
+        "openoffice_fr": "=CONCATENER(texte1; [texte2]; ...)",
+        "google": "=CONCATENATE(string1, [string2], ...)"
+      },
+      "description": {
+        "pt": "Une dois ou mais textos. O operador & também funciona: =A1&\" \"&B1",
+        "en": "Joins two or more text strings. The & operator also works: =A1&\" \"&B1",
+        "es": "Une dos o más textos. El operador & también funciona: =A1&\" \"&B1",
+        "fr": "Joint deux chaînes de texte. L'opérateur & fonctionne aussi : =A1&\" \"&B1"
+      },
+      "example": {
+        "pt": "=CONCATENAR(A1; \" \"; B1) → \"Dave Palles\"",
+        "en": "=CONCATENATE(A1, \" \", B1) → \"Dave Palles\"",
+        "es": "=CONCATENAR(A1; \" \"; B1) → \"Dave Palles\"",
+        "fr": "=CONCATENER(A1; \" \"; B1) → \"Dave Palles\""
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "CONCATENATE",
+        "CONCATENAR",
+        "CONCATENER"
+      ]
+    },
+    {
+      "id": "SUBSTITUTE",
+      "category": "Texto",
+      "excel": "SUBSTITUTE",
+      "openoffice_pt": "SUBSTITUIR",
+      "openoffice_es": "SUSTITUIR",
+      "openoffice_fr": "SUBSTITUE",
+      "google": "SUBSTITUTE",
+      "syntax": {
+        "excel": "=SUBSTITUTE(text, old_text, new_text, [instance])",
+        "openoffice_pt": "=SUBSTITUIR(texto; texto_antigo; novo_texto; [ocorrência])",
+        "openoffice_es": "=SUSTITUIR(texto; texto_original; texto_nuevo; [ocurrencia])",
+        "openoffice_fr": "=SUBSTITUE(texte; ancien_texte; nouveau_texte; [occurrence])",
+        "google": "=SUBSTITUTE(text, search_for, replace_with, [occurrence])"
+      },
+      "description": {
+        "pt": "Substitui todas as ocorrências de um texto por outro.",
+        "en": "Replaces all occurrences of one text with another.",
+        "es": "Sustituye todas las ocurrencias de un texto por otro.",
+        "fr": "Remplace toutes les occurrences d'un texte par un autre."
+      },
+      "example": {
+        "pt": "=SUBSTITUIR(A1; \"SP\"; \"São Paulo\")",
+        "en": "=SUBSTITUTE(A1, \"NY\", \"New York\")",
+        "es": "=SUSTITUIR(A1; \"MX\"; \"México\")",
+        "fr": "=SUBSTITUE(A1; \"FR\"; \"France\")"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "SUBSTITUTE",
+        "SUBSTITUIR",
+        "SUSTITUIR",
+        "SUBSTITUE"
+      ]
+    },
+    {
+      "id": "TEXT",
+      "category": "Texto",
+      "excel": "TEXT",
+      "openoffice_pt": "TEXTO",
+      "openoffice_es": "TEXTO",
+      "openoffice_fr": "TEXTE",
+      "google": "TEXT",
+      "syntax": {
+        "excel": "=TEXT(value, format_text)",
+        "openoffice_pt": "=TEXTO(valor; formato_texto)",
+        "openoffice_es": "=TEXTO(valor; formato_texto)",
+        "openoffice_fr": "=TEXTE(valeur; format_texte)",
+        "google": "=TEXT(number, format)"
+      },
+      "description": {
+        "pt": "Converte um número em texto com formato específico.",
+        "en": "Converts a number to text with a specific format.",
+        "es": "Convierte un número en texto con formato específico.",
+        "fr": "Convertit un nombre en texte avec un format spécifique."
+      },
+      "example": {
+        "pt": "=TEXTO(1234.5; \"R$ #.##0,00\") → \"R$ 1.234,50\"",
+        "en": "=TEXT(1234.5, \"$#,##0.00\") → \"$1,234.50\"",
+        "es": "=TEXTO(1234.5; \"$#.##0,00\") → \"$1.234,50\"",
+        "fr": "=TEXTE(1234.5; \"# ##0,00 €\") → \"1 234,50 €\""
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "TEXT",
+        "TEXTO",
+        "TEXTE"
+      ]
+    },
+    {
+      "id": "TODAY",
+      "category": "Data e Hora",
+      "excel": "TODAY",
+      "openoffice_pt": "HOJE",
+      "openoffice_es": "HOY",
+      "openoffice_fr": "AUJOURD'HUI",
+      "google": "TODAY",
+      "syntax": {
+        "excel": "=TODAY()",
+        "openoffice_pt": "=HOJE()",
+        "openoffice_es": "=HOY()",
+        "openoffice_fr": "=AUJOURD'HUI()",
+        "google": "=TODAY()"
+      },
+      "description": {
+        "pt": "Retorna a data atual. Atualiza automaticamente a cada abertura.",
+        "en": "Returns the current date. Updates automatically each time the file opens.",
+        "es": "Devuelve la fecha actual. Se actualiza automáticamente al abrir.",
+        "fr": "Renvoie la date du jour. Se met à jour à chaque ouverture."
+      },
+      "example": {
+        "pt": "=HOJE() → 22/04/2026",
+        "en": "=TODAY() → 04/22/2026",
+        "es": "=HOY() → 22/04/2026",
+        "fr": "=AUJOURD'HUI() → 22/04/2026"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "TODAY",
+        "HOJE",
+        "HOY",
+        "AUJOURD'HUI",
+        "AUJOURDHUI"
+      ]
+    },
+    {
+      "id": "NOW",
+      "category": "Data e Hora",
+      "excel": "NOW",
+      "openoffice_pt": "AGORA",
+      "openoffice_es": "AHORA",
+      "openoffice_fr": "MAINTENANT",
+      "google": "NOW",
+      "syntax": {
+        "excel": "=NOW()",
+        "openoffice_pt": "=AGORA()",
+        "openoffice_es": "=AHORA()",
+        "openoffice_fr": "=MAINTENANT()",
+        "google": "=NOW()"
+      },
+      "description": {
+        "pt": "Retorna a data e hora atual.",
+        "en": "Returns the current date and time.",
+        "es": "Devuelve la fecha y hora actual.",
+        "fr": "Renvoie la date et l'heure actuelles."
+      },
+      "example": {
+        "pt": "=AGORA() → 22/04/2026 14:35",
+        "en": "=NOW() → 04/22/2026 14:35",
+        "es": "=AHORA() → 22/04/2026 14:35",
+        "fr": "=MAINTENANT() → 22/04/2026 14:35"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "NOW",
+        "AGORA",
+        "AHORA",
+        "MAINTENANT"
+      ]
+    },
+    {
+      "id": "DATE",
+      "category": "Data e Hora",
+      "excel": "DATE",
+      "openoffice_pt": "DATA",
+      "openoffice_es": "FECHA",
+      "openoffice_fr": "DATE",
+      "google": "DATE",
+      "syntax": {
+        "excel": "=DATE(year, month, day)",
+        "openoffice_pt": "=DATA(ano; mês; dia)",
+        "openoffice_es": "=FECHA(año; mes; día)",
+        "openoffice_fr": "=DATE(année; mois; jour)",
+        "google": "=DATE(year, month, day)"
+      },
+      "description": {
+        "pt": "Cria uma data a partir de ano, mês e dia.",
+        "en": "Creates a date from year, month and day values.",
+        "es": "Crea una fecha a partir de año, mes y día.",
+        "fr": "Crée une date à partir de l'année, du mois et du jour."
+      },
+      "example": {
+        "pt": "=DATA(2026; 4; 22) → 22/04/2026",
+        "en": "=DATE(2026, 4, 22) → 04/22/2026",
+        "es": "=FECHA(2026; 4; 22) → 22/04/2026",
+        "fr": "=DATE(2026; 4; 22) → 22/04/2026"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "DATE",
+        "DATA",
+        "FECHA"
+      ]
+    },
+    {
+      "id": "YEAR",
+      "category": "Data e Hora",
+      "excel": "YEAR",
+      "openoffice_pt": "ANO",
+      "openoffice_es": "AÑO",
+      "openoffice_fr": "ANNEE",
+      "google": "YEAR",
+      "syntax": {
+        "excel": "=YEAR(date)",
+        "openoffice_pt": "=ANO(data)",
+        "openoffice_es": "=AÑO(fecha)",
+        "openoffice_fr": "=ANNEE(date)",
+        "google": "=YEAR(date)"
+      },
+      "description": {
+        "pt": "Extrai o ano de uma data.",
+        "en": "Extracts the year from a date.",
+        "es": "Extrae el año de una fecha.",
+        "fr": "Extrait l'année d'une date."
+      },
+      "example": {
+        "pt": "=ANO(HOJE()) → 2026",
+        "en": "=YEAR(TODAY()) → 2026",
+        "es": "=AÑO(HOY()) → 2026",
+        "fr": "=ANNEE(AUJOURD'HUI()) → 2026"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "YEAR",
+        "ANO",
+        "AÑO",
+        "ANNEE",
+        "ANNÉE"
+      ]
+    },
+    {
+      "id": "MONTH",
+      "category": "Data e Hora",
+      "excel": "MONTH",
+      "openoffice_pt": "MÊS",
+      "openoffice_es": "MES",
+      "openoffice_fr": "MOIS",
+      "google": "MONTH",
+      "syntax": {
+        "excel": "=MONTH(date)",
+        "openoffice_pt": "=MÊS(data)",
+        "openoffice_es": "=MES(fecha)",
+        "openoffice_fr": "=MOIS(date)",
+        "google": "=MONTH(date)"
+      },
+      "description": {
+        "pt": "Extrai o mês (1-12) de uma data.",
+        "en": "Extracts the month (1-12) from a date.",
+        "es": "Extrae el mes (1-12) de una fecha.",
+        "fr": "Extrait le mois (1-12) d'une date."
+      },
+      "example": {
+        "pt": "=MÊS(HOJE()) → 4",
+        "en": "=MONTH(TODAY()) → 4",
+        "es": "=MES(HOY()) → 4",
+        "fr": "=MOIS(AUJOURD'HUI()) → 4"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "MONTH",
+        "MÊS",
+        "MES",
+        "MOIS"
+      ]
+    },
+    {
+      "id": "DAY",
+      "category": "Data e Hora",
+      "excel": "DAY",
+      "openoffice_pt": "DIA",
+      "openoffice_es": "DIA",
+      "openoffice_fr": "JOUR",
+      "google": "DAY",
+      "syntax": {
+        "excel": "=DAY(date)",
+        "openoffice_pt": "=DIA(data)",
+        "openoffice_es": "=DIA(fecha)",
+        "openoffice_fr": "=JOUR(date)",
+        "google": "=DAY(date)"
+      },
+      "description": {
+        "pt": "Extrai o dia (1-31) de uma data.",
+        "en": "Extracts the day (1-31) from a date.",
+        "es": "Extrae el día (1-31) de una fecha.",
+        "fr": "Extrait le jour (1-31) d'une date."
+      },
+      "example": {
+        "pt": "=DIA(HOJE()) → 22",
+        "en": "=DAY(TODAY()) → 22",
+        "es": "=DIA(HOY()) → 22",
+        "fr": "=JOUR(AUJOURD'HUI()) → 22"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "DAY",
+        "DIA",
+        "JOUR"
+      ]
+    },
+    {
+      "id": "DATEDIF",
+      "category": "Data e Hora",
+      "excel": "DATEDIF",
+      "openoffice_pt": "DATADIF",
+      "openoffice_es": "SIFECHA",
+      "openoffice_fr": "DATEDIF",
+      "google": "DATEDIF",
+      "syntax": {
+        "excel": "=DATEDIF(start_date, end_date, unit)",
+        "openoffice_pt": "=DATADIF(data_inicial; data_final; unidade)",
+        "openoffice_es": "=SIFECHA(fecha_inicio; fecha_fin; unidad)",
+        "openoffice_fr": "=DATEDIF(date_début; date_fin; unité)",
+        "google": "=DATEDIF(start_date, end_date, unit)"
+      },
+      "description": {
+        "pt": "Calcula a diferença entre duas datas. Unidades: D=dias, M=meses, Y=anos.",
+        "en": "Calculates the difference between two dates. Units: D=days, M=months, Y=years.",
+        "es": "Calcula la diferencia entre dos fechas. Unidades: D=días, M=meses, Y=años.",
+        "fr": "Calcule la différence entre deux dates. Unités: D=jours, M=mois, Y=années."
+      },
+      "example": {
+        "pt": "=DATADIF(A1; HOJE(); \"Y\") → idade em anos",
+        "en": "=DATEDIF(A1, TODAY(), \"Y\") → age in years",
+        "es": "=SIFECHA(A1; HOY(); \"Y\") → edad en años",
+        "fr": "=DATEDIF(A1; AUJOURD'HUI(); \"Y\") → âge en années"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "DATEDIF",
+        "DATADIF",
+        "SIFECHA"
+      ]
+    },
+    {
+      "id": "COUNT",
+      "category": "Estatística",
+      "excel": "COUNT",
+      "openoffice_pt": "CONT.NÚM",
+      "openoffice_es": "CONTAR",
+      "openoffice_fr": "NB",
+      "google": "COUNT",
+      "syntax": {
+        "excel": "=COUNT(value1, [value2], ...)",
+        "openoffice_pt": "=CONT.NÚM(valor1; [valor2]; ...)",
+        "openoffice_es": "=CONTAR(valor1; [valor2]; ...)",
+        "openoffice_fr": "=NB(valeur1; [valeur2]; ...)",
+        "google": "=COUNT(value1, [value2], ...)"
+      },
+      "description": {
+        "pt": "Conta células que contêm números.",
+        "en": "Counts cells that contain numbers.",
+        "es": "Cuenta celdas que contienen números.",
+        "fr": "Compte les cellules contenant des nombres."
+      },
+      "example": {
+        "pt": "=CONT.NÚM(A1:A100)",
+        "en": "=COUNT(A1:A100)",
+        "es": "=CONTAR(A1:A100)",
+        "fr": "=NB(A1:A100)"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "COUNT",
+        "CONT.NÚM",
+        "CONTAR",
+        "NB"
+      ]
+    },
+    {
+      "id": "COUNTA",
+      "category": "Estatística",
+      "excel": "COUNTA",
+      "openoffice_pt": "CONT.VALORES",
+      "openoffice_es": "CONTARA",
+      "openoffice_fr": "NBVAL",
+      "google": "COUNTA",
+      "syntax": {
+        "excel": "=COUNTA(value1, [value2], ...)",
+        "openoffice_pt": "=CONT.VALORES(valor1; [valor2]; ...)",
+        "openoffice_es": "=CONTARA(valor1; [valor2]; ...)",
+        "openoffice_fr": "=NBVAL(valeur1; [valeur2]; ...)",
+        "google": "=COUNTA(value1, [value2], ...)"
+      },
+      "description": {
+        "pt": "Conta células não vazias (inclui texto, números, erros).",
+        "en": "Counts non-empty cells (includes text, numbers, errors).",
+        "es": "Cuenta celdas no vacías (incluye texto, números, errores).",
+        "fr": "Compte les cellules non vides (inclut texte, nombres, erreurs)."
+      },
+      "example": {
+        "pt": "=CONT.VALORES(A1:A100)",
+        "en": "=COUNTA(A1:A100)",
+        "es": "=CONTARA(A1:A100)",
+        "fr": "=NBVAL(A1:A100)"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "COUNTA",
+        "CONT.VALORES",
+        "CONTARA",
+        "NBVAL"
+      ]
+    },
+    {
+      "id": "COUNTIF",
+      "category": "Estatística",
+      "excel": "COUNTIF",
+      "openoffice_pt": "CONT.SE",
+      "openoffice_es": "CONTAR.SI",
+      "openoffice_fr": "NB.SI",
+      "google": "COUNTIF",
+      "syntax": {
+        "excel": "=COUNTIF(range, criteria)",
+        "openoffice_pt": "=CONT.SE(intervalo; critérios)",
+        "openoffice_es": "=CONTAR.SI(rango; criterios)",
+        "openoffice_fr": "=NB.SI(plage; critères)",
+        "google": "=COUNTIF(range, criterion)"
+      },
+      "description": {
+        "pt": "Conta células que atendem a um critério específico.",
+        "en": "Counts cells that meet a specific criterion.",
+        "es": "Cuenta celdas que cumplen un criterio específico.",
+        "fr": "Compte les cellules qui répondent à un critère spécifique."
+      },
+      "example": {
+        "pt": "=CONT.SE(A1:A100; \">100\")",
+        "en": "=COUNTIF(A1:A100, \">100\")",
+        "es": "=CONTAR.SI(A1:A100; \">100\")",
+        "fr": "=NB.SI(A1:A100; \">100\")"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "COUNTIF",
+        "CONT.SE",
+        "CONTAR.SI",
+        "NB.SI"
+      ]
+    },
+    {
+      "id": "SUMIF",
+      "category": "Estatística",
+      "excel": "SUMIF",
+      "openoffice_pt": "SOMASE",
+      "openoffice_es": "SUMAR.SI",
+      "openoffice_fr": "SOMME.SI",
+      "google": "SUMIF",
+      "syntax": {
+        "excel": "=SUMIF(range, criteria, [sum_range])",
+        "openoffice_pt": "=SOMASE(intervalo; critérios; [intervalo_soma])",
+        "openoffice_es": "=SUMAR.SI(rango; criterios; [rango_suma])",
+        "openoffice_fr": "=SOMME.SI(plage; critères; [plage_somme])",
+        "google": "=SUMIF(range, criterion, [sum_range])"
+      },
+      "description": {
+        "pt": "Soma valores que atendem a um critério.",
+        "en": "Sums values that meet a criterion.",
+        "es": "Suma valores que cumplen un criterio.",
+        "fr": "Additionne les valeurs qui répondent à un critère."
+      },
+      "example": {
+        "pt": "=SOMASE(B1:B100; \"SP\"; C1:C100)",
+        "en": "=SUMIF(B1:B100, \"NY\", C1:C100)",
+        "es": "=SUMAR.SI(B1:B100; \"MX\"; C1:C100)",
+        "fr": "=SOMME.SI(B1:B100; \"FR\"; C1:C100)"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "SUMIF",
+        "SOMASE",
+        "SUMAR.SI",
+        "SOMME.SI"
+      ]
+    },
+    {
+      "id": "RANK",
+      "category": "Estatística",
+      "excel": "RANK",
+      "openoffice_pt": "ORDEM",
+      "openoffice_es": "JERARQUIA",
+      "openoffice_fr": "RANG",
+      "google": "RANK",
+      "syntax": {
+        "excel": "=RANK(number, ref, [order])",
+        "openoffice_pt": "=ORDEM(número; ref; [ordem])",
+        "openoffice_es": "=JERARQUIA(número; ref; [orden])",
+        "openoffice_fr": "=RANG(nombre; réf; [ordre])",
+        "google": "=RANK(value, data, [is_ascending])"
+      },
+      "description": {
+        "pt": "Retorna a posição de ranking de um número. Ordem 0=decrescente, 1=crescente.",
+        "en": "Returns the rank of a number in a list. Order 0=descending, 1=ascending.",
+        "es": "Devuelve el rango de un número. Orden 0=descendente, 1=ascendente.",
+        "fr": "Renvoie le rang d'un nombre. Ordre 0=décroissant, 1=croissant."
+      },
+      "example": {
+        "pt": "=ORDEM(A2; $A$2:$A$20; 0)",
+        "en": "=RANK(A2, $A$2:$A$20, 0)",
+        "es": "=JERARQUIA(A2; $A$2:$A$20; 0)",
+        "fr": "=RANG(A2; $A$2:$A$20; 0)"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "RANK",
+        "ORDEM",
+        "JERARQUIA",
+        "RANG"
+      ]
+    },
+    {
+      "id": "PMT",
+      "category": "Financeiro",
+      "excel": "PMT",
+      "openoffice_pt": "PGTO",
+      "openoffice_es": "PAGO",
+      "openoffice_fr": "VPM",
+      "google": "PMT",
+      "syntax": {
+        "excel": "=PMT(rate, nper, pv, [fv], [type])",
+        "openoffice_pt": "=PGTO(taxa; nper; vp; [vf]; [tipo])",
+        "openoffice_es": "=PAGO(tasa; nper; va; [vf]; [tipo])",
+        "openoffice_fr": "=VPM(taux; npm; va; [vc]; [type])",
+        "google": "=PMT(rate, number_of_periods, present_value)"
+      },
+      "description": {
+        "pt": "Calcula o valor da prestação de um empréstimo. Taxa mensal = taxa anual/12.",
+        "en": "Calculates the payment for a loan. Monthly rate = annual rate/12.",
+        "es": "Calcula el pago periódico de un préstamo. Tasa mensual = tasa anual/12.",
+        "fr": "Calcule le paiement périodique d'un prêt. Taux mensuel = taux annuel/12."
+      },
+      "example": {
+        "pt": "=PGTO(0,01; 24; -10000) → prestação de R$10k em 24x a 1%",
+        "en": "=PMT(0.01, 24, -10000) → payment for $10k over 24 months at 1%",
+        "es": "=PAGO(0,01; 24; -10000) → cuota de $10k en 24 meses al 1%",
+        "fr": "=VPM(0,01; 24; -10000) → paiement de 10k€ sur 24 mois à 1%"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "PMT",
+        "PGTO",
+        "PAGO",
+        "VPM"
+      ]
+    },
+    {
+      "id": "ISBLANK",
+      "category": "Informação",
+      "excel": "ISBLANK",
+      "openoffice_pt": "ÉCÉL.VAZIA",
+      "openoffice_es": "ESBLANCO",
+      "openoffice_fr": "ESTVIDE",
+      "google": "ISBLANK",
+      "syntax": {
+        "excel": "=ISBLANK(value)",
+        "openoffice_pt": "=ÉCÉL.VAZIA(valor)",
+        "openoffice_es": "=ESBLANCO(valor)",
+        "openoffice_fr": "=ESTVIDE(valeur)",
+        "google": "=ISBLANK(value)"
+      },
+      "description": {
+        "pt": "Retorna VERDADEIRO se a célula estiver vazia.",
+        "en": "Returns TRUE if the cell is empty.",
+        "es": "Devuelve VERDADERO si la celda está vacía.",
+        "fr": "Renvoie VRAI si la cellule est vide."
+      },
+      "example": {
+        "pt": "=SE(ÉCÉL.VAZIA(A1); \"Vazio\"; \"Preenchido\")",
+        "en": "=IF(ISBLANK(A1), \"Empty\", \"Has value\")",
+        "es": "=SI(ESBLANCO(A1); \"Vacío\"; \"Con valor\")",
+        "fr": "=SI(ESTVIDE(A1); \"Vide\"; \"Rempli\")"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "ISBLANK",
+        "ÉCÉL.VAZIA",
+        "ESBLANCO",
+        "ESTVIDE"
+      ]
+    },
+    {
+      "id": "ISNUMBER",
+      "category": "Informação",
+      "excel": "ISNUMBER",
+      "openoffice_pt": "É.NÚM",
+      "openoffice_es": "ESNUMERO",
+      "openoffice_fr": "ESTNUM",
+      "google": "ISNUMBER",
+      "syntax": {
+        "excel": "=ISNUMBER(value)",
+        "openoffice_pt": "=É.NÚM(valor)",
+        "openoffice_es": "=ESNUMERO(valor)",
+        "openoffice_fr": "=ESTNUM(valeur)",
+        "google": "=ISNUMBER(value)"
+      },
+      "description": {
+        "pt": "Retorna VERDADEIRO se o valor for um número.",
+        "en": "Returns TRUE if the value is a number.",
+        "es": "Devuelve VERDADERO si el valor es un número.",
+        "fr": "Renvoie VRAI si la valeur est un nombre."
+      },
+      "example": {
+        "pt": "=É.NÚM(A1)",
+        "en": "=ISNUMBER(A1)",
+        "es": "=ESNUMERO(A1)",
+        "fr": "=ESTNUM(A1)"
+      },
+      "google_exclusive": false,
+      "excel_exclusive": false,
+      "aliases": [
+        "ISNUMBER",
+        "É.NÚM",
+        "ESNUMERO",
+        "ESTNUM"
+      ]
+    },
+    {
+      "id": "QUERY",
+      "category": "Exclusivo Google Sheets",
+      "excel": "— (não disponível)",
+      "openoffice_pt": "— (não disponível)",
+      "openoffice_es": "— (no disponible)",
+      "openoffice_fr": "— (non disponible)",
+      "google": "QUERY",
+      "syntax": {
+        "excel": "Não disponível. Alternativa: Power Query",
+        "openoffice_pt": "Não disponível",
+        "openoffice_es": "No disponible",
+        "openoffice_fr": "Non disponible",
+        "google": "=QUERY(data, query, [headers])"
+      },
+      "description": {
+        "pt": "Executa consultas estilo SQL sobre intervalos de dados. Exclusivo Google Sheets.",
+        "en": "Runs SQL-style queries on data ranges. Google Sheets exclusive.",
+        "es": "Ejecuta consultas estilo SQL sobre rangos de datos. Exclusivo de Google Sheets.",
+        "fr": "Exécute des requêtes de style SQL sur des plages de données. Exclusif à Google Sheets."
+      },
+      "example": {
+        "pt": "=QUERY(A:D; \"SELECT A, B WHERE C > 100 ORDER BY B\")",
+        "en": "=QUERY(A:D, \"SELECT A, B WHERE C > 100 ORDER BY B\")",
+        "es": "=QUERY(A:D; \"SELECT A, B WHERE C > 100 ORDER BY B\")",
+        "fr": "=QUERY(A:D; \"SELECT A, B WHERE C > 100 ORDER BY B\")"
+      },
+      "google_exclusive": true,
+      "excel_exclusive": false,
+      "openoffice_available": false,
+      "aliases": [
+        "QUERY"
+      ]
+    },
+    {
+      "id": "IMPORTRANGE",
+      "category": "Exclusivo Google Sheets",
+      "excel": "— (não disponível)",
+      "openoffice_pt": "— (não disponível)",
+      "openoffice_es": "— (no disponible)",
+      "openoffice_fr": "— (non disponible)",
+      "google": "IMPORTRANGE",
+      "syntax": {
+        "excel": "Não disponível. Use Power Query para importar de outro arquivo.",
+        "openoffice_pt": "Não disponível",
+        "openoffice_es": "No disponible",
+        "openoffice_fr": "Non disponible",
+        "google": "=IMPORTRANGE(spreadsheet_url, range_string)"
+      },
+      "description": {
+        "pt": "Importa dados de outra planilha Google. Exclusivo Google Sheets.",
+        "en": "Imports data from another Google Spreadsheet. Google Sheets exclusive.",
+        "es": "Importa datos de otra hoja de Google. Exclusivo de Google Sheets.",
+        "fr": "Importe des données d'une autre feuille Google. Exclusif à Google Sheets."
+      },
+      "example": {
+        "pt": "=IMPORTRANGE(\"URL_DA_PLANILHA\"; \"Planilha1!A1:D100\")",
+        "en": "=IMPORTRANGE(\"SPREADSHEET_URL\", \"Sheet1!A1:D100\")",
+        "es": "=IMPORTRANGE(\"URL_HOJA\"; \"Hoja1!A1:D100\")",
+        "fr": "=IMPORTRANGE(\"URL_FEUILLE\"; \"Feuille1!A1:D100\")"
+      },
+      "google_exclusive": true,
+      "excel_exclusive": false,
+      "openoffice_available": false,
+      "aliases": [
+        "IMPORTRANGE"
+      ]
+    },
+    {
+      "id": "ARRAYFORMULA",
+      "category": "Exclusivo Google Sheets",
+      "excel": "N/A (usa Ctrl+Shift+Enter no Excel antigo)",
+      "openoffice_pt": "N/A (usa Ctrl+Shift+Enter)",
+      "openoffice_es": "N/A (usa Ctrl+Shift+Intro)",
+      "openoffice_fr": "N/A (utilise Ctrl+Maj+Entrée)",
+      "google": "ARRAYFORMULA",
+      "syntax": {
+        "excel": "Excel 365: usa @ e spill automático. Antigo: Ctrl+Shift+Enter",
+        "openoffice_pt": "Use Ctrl+Shift+Enter para fórmulas matriciais",
+        "openoffice_es": "Use Ctrl+Shift+Intro para fórmulas matriciales",
+        "openoffice_fr": "Utilisez Ctrl+Maj+Entrée pour les formules matricielles",
+        "google": "=ARRAYFORMULA(array_formula)"
+      },
+      "description": {
+        "pt": "Aplica uma fórmula a um intervalo inteiro sem precisar copiar célula a célula. Exclusivo Google Sheets.",
+        "en": "Applies a formula to an entire range without copying cell by cell. Google Sheets exclusive.",
+        "es": "Aplica una fórmula a un rango completo sin copiar celda a celda. Exclusivo de Google Sheets.",
+        "fr": "Applique une formule à toute une plage sans copier cellule par cellule. Exclusif à Google Sheets."
+      },
+      "example": {
+        "pt": "=ARRAYFORMULA(A1:A100 * B1:B100)",
+        "en": "=ARRAYFORMULA(A1:A100 * B1:B100)",
+        "es": "=ARRAYFORMULA(A1:A100 * B1:B100)",
+        "fr": "=ARRAYFORMULA(A1:A100 * B1:B100)"
+      },
+      "google_exclusive": true,
+      "excel_exclusive": false,
+      "aliases": [
+        "ARRAYFORMULA"
+      ]
+    },
+    {
+      "id": "BIN2HEX",
+      "category": "Engenharia",
+      "excel": "BIN2HEX",
+      "openoffice_pt": "BINAHEX",
+      "google": "BIN2HEX",
+      "description": {
+        "pt": "Converte um número binário em hexadecimal.",
+        "en": "Converts a binary number to hexadecimal.",
+        "es": "Convierte un número binario en hexadecimal.",
+        "fr": "Convertit un nombre binaire en hexadécimal."
+      },
+      "syntax": {
+        "google": "=BIN2HEX(binary_number, [num_places])"
+      },
+      "example": {
+        "pt": "=BIN2HEX(1101)"
+      },
+      "openoffice_es": "BIN2HEX",
+      "openoffice_fr": "BIN2HEX",
+      "aliases": [
+        "BIN2HEX",
+        "BINAHEX"
+      ]
+    },
+    {
+      "id": "COMPLEX",
+      "category": "Engenharia",
+      "excel": "COMPLEX",
+      "openoffice_pt": "COMPLEXO",
+      "google": "COMPLEX",
+      "description": {
+        "pt": "Converte coeficientes reais e imaginários em um número complexo.",
+        "en": "Converts real and imaginary coefficients into a complex number.",
+        "es": "Convierte coeficientes reales e imaginarios en un número complejo.",
+        "fr": "Convertit des coefficients réels et imaginaires en un nombre complexe."
+      },
+      "syntax": {
+        "google": "=COMPLEX(real_part, imaginary_part)"
+      },
+      "example": {
+        "pt": "=COMPLEXO(3; 4)"
+      },
+      "openoffice_es": "COMPLEX",
+      "openoffice_fr": "COMPLEX",
+      "aliases": [
+        "COMPLEX",
+        "COMPLEXO",
+        "COMPLEXE"
+      ]
+    },
+    {
+      "id": "ISERROR",
+      "category": "Informação",
+      "excel": "ISERROR",
+      "openoffice_pt": "ÉERROS",
+      "google": "ISERROR",
+      "description": {
+        "pt": "Verifica se um valor é um erro.",
+        "en": "Checks whether a value is an error.",
+        "es": "Comprueba si un valor es un error.",
+        "fr": "Vérifie si une valeur est une erreur."
+      },
+      "syntax": {
+        "google": "=ISERROR(value)"
+      },
+      "example": {
+        "pt": "=ÉERROS(A1)"
+      },
+      "openoffice_es": "ISERROR",
+      "openoffice_fr": "ISERROR",
+      "aliases": [
+        "ISERROR",
+        "ÉERRO",
+        "ESERROR",
+        "ESTERREUR"
+      ]
+    },
+    {
+      "id": "UNIQUE",
+      "category": "Matriz Dinâmica",
+      "excel": "UNIQUE",
+      "google": "UNIQUE",
+      "description": {
+        "pt": "Retorna uma lista de valores exclusivos em uma lista ou intervalo.",
+        "en": "Returns a list of unique values in a list or range.",
+        "es": "Devuelve una lista de valores únicos de una lista o rango.",
+        "fr": "Renvoie une liste de valeurs uniques dans une liste ou une plage."
+      },
+      "syntax": {
+        "google": "=UNIQUE(range)"
+      },
+      "example": {
+        "pt": "=UNIQUE(A1:A10)"
+      },
+      "openoffice_es": "UNIQUE",
+      "openoffice_fr": "UNIQUE",
+      "openoffice_pt": "— (não disponível no OpenOffice)",
+      "aliases": [
+        "UNIQUE"
+      ]
+    },
+    {
+      "id": "FILTER_FUNC",
+      "category": "Matriz Dinâmica",
+      "excel": "FILTER",
+      "google": "FILTER",
+      "description": {
+        "pt": "Filtra um intervalo ou matriz com base em critérios booleanos.",
+        "en": "Filters a range or array based on boolean criteria.",
+        "es": "Filtra un rango o matriz según criterios booleanos.",
+        "fr": "Filtre une plage ou un tableau selon des critères booléens."
+      },
+      "syntax": {
+        "google": "=FILTER(range, condition1, [condition2, ...])"
+      },
+      "example": {
+        "pt": "=FILTER(A1:B10; A1:A10 > 5)"
+      },
+      "openoffice_es": "FILTER",
+      "openoffice_fr": "FILTER",
+      "openoffice_pt": "— (não disponível no OpenOffice)",
+      "aliases": [
+        "FILTER_FUNC",
+        "FILTER"
+      ]
+    },
+    {
+      "id": "TEXTJOIN",
+      "category": "Texto",
+      "excel": "TEXTJOIN",
+      "openoffice_pt": "UNIRTEXTO",
+      "google": "TEXTJOIN",
+      "description": {
+        "pt": "Combina o texto de vários intervalos e/ou cadeias de caracteres.",
+        "en": "Combines the text from multiple ranges and/or strings.",
+        "es": "Combina el texto de vários rangos o cadenas.",
+        "fr": "Combine le texte de plusieurs plages ou chaînes."
+      },
+      "syntax": {
+        "google": "=TEXTJOIN(delimiter, ignore_empty, text1, ...)"
+      },
+      "example": {
+        "pt": "=UNIRTEXTO(\", \"; VERDADEIRO; A1:A5)"
+      },
+      "openoffice_es": "TEXTJOIN",
+      "openoffice_fr": "TEXTJOIN",
+      "aliases": [
+        "TEXTJOIN",
+        "UNIRTEXTO",
+        "UNIRTEXTOS"
+      ]
+    },
+    {
+      "id": "RANDBETWEEN",
+      "category": "Matemática",
+      "excel": "RANDBETWEEN",
+      "openoffice_pt": "ALEATÓRIOENTRE",
+      "google": "RANDBETWEEN",
+      "description": {
+        "pt": "Retorna um número aleatório entre os números especificados.",
+        "en": "Returns a random integer number between the numbers you specify.",
+        "es": "Devuelve un número aleatorio entre los números que especifique.",
+        "fr": "Renvoie un nombre aléatoire entre les nombres spécifiés."
+      },
+      "syntax": {
+        "google": "=RANDBETWEEN(low, high)"
+      },
+      "example": {
+        "pt": "=ALEATÓRIOENTRE(1; 100)"
+      },
+      "openoffice_es": "RANDBETWEEN",
+      "openoffice_fr": "RANDBETWEEN",
+      "aliases": [
+        "RANDBETWEEN",
+        "ALEATÓRIOENTRE",
+        "ALEATORIOENTRE",
+        "ALEA.ENTRE.BORNES"
+      ]
+    },
+    {
+      "id": "ISFORMULA",
+      "category": "Informação",
+      "excel": "ISFORMULA",
+      "openoffice_pt": "ÉFÓRMULA",
+      "google": "ISFORMULA",
+      "description": {
+        "pt": "Verifica se há uma referência a uma célula que contém uma fórmula.",
+        "en": "Checks whether there is a reference to a cell that contains a formula.",
+        "es": "Comprueba si una celda contiene una fórmula.",
+        "fr": "Vérifie si une cellule contient une formule."
+      },
+      "syntax": {
+        "google": "=ISFORMULA(...)"
+      },
+      "example": {
+        "pt": "=ISFORMULA(...)"
+      },
+      "openoffice_es": "ISFORMULA",
+      "openoffice_fr": "ISFORMULA",
+      "aliases": [
+        "ISFORMULA",
+        "ÉFÓRMULA",
+        "ESFORMULA",
+        "ESTFORMULE"
+      ]
+    },
+    {
+      "id": "MROUND",
+      "category": "Matemática",
+      "excel": "MROUND",
+      "openoffice_pt": "MARREDPRECI",
+      "google": "MROUND",
+      "description": {
+        "pt": "Retorna um número arredondado para o múltiplo desejado.",
+        "en": "Returns a number rounded to the desired multiple.",
+        "es": "Devuelve un número redondeado al múltiplo deseado.",
+        "fr": "Renvoie un nombre arrondi au multiple souhaité."
+      },
+      "syntax": {
+        "google": "=MROUND(...)"
+      },
+      "example": {
+        "pt": "=MROUND(...)"
+      },
+      "openoffice_es": "MROUND",
+      "openoffice_fr": "MROUND",
+      "aliases": [
+        "MROUND",
+        "MARRED",
+        "REDOND.MULT",
+        "ARRONDI.AU.MULTIPLE"
+      ]
+    },
+    {
+      "id": "SUBTOTAL",
+      "category": "Matemática",
+      "excel": "SUBTOTAL",
+      "openoffice_pt": "SUBTOTAL",
+      "google": "SUBTOTAL",
+      "description": {
+        "pt": "Retorna um subtotal em uma lista ou banco de dados.",
+        "en": "Returns a subtotal in a list or database.",
+        "es": "Devuelve un subtotal en una lista o base de datos.",
+        "fr": "Renvoie un sous-total dans une liste ou une base de données."
+      },
+      "syntax": {
+        "google": "=SUBTOTAL(...)"
+      },
+      "example": {
+        "pt": "=SUBTOTAL(...)"
+      },
+      "openoffice_es": "SUBTOTAL",
+      "openoffice_fr": "SUBTOTAL",
+      "aliases": [
+        "SUBTOTAL",
+        "SUBTOTAL"
+      ]
+    },
+    {
+      "id": "PROPER",
+      "category": "Texto",
+      "excel": "PROPER",
+      "openoffice_pt": "PRI.MAIÚSCULA",
+      "google": "PROPER",
+      "description": {
+        "pt": "Coloca a primeira letra de cada palavra em maiúscula.",
+        "en": "Capitalizes the first letter in each word of a text value.",
+        "es": "Pone en mayúscula a la primera letra de cada palabra.",
+        "fr": "Met en majuscule a la première lettre de chaque mot."
+      },
+      "syntax": {
+        "google": "=PROPER(...)"
+      },
+      "example": {
+        "pt": "=PROPER(...)"
+      },
+      "openoffice_es": "PROPER",
+      "openoffice_fr": "PROPER",
+      "aliases": [
+        "PROPER",
+        "PRI.MAIÚSCULA",
+        "NOMPROPIO",
+        "NOMPROPRE"
+      ]
+    },
+    {
+      "id": "FORECAST",
+      "category": "Estatística",
+      "excel": "FORECAST",
+      "openoffice_pt": "PREVISÃO",
+      "google": "FORECAST",
+      "description": {
+        "pt": "Calcula ou prevê um valor futuro com base em valores existentes.",
+        "en": "Calculates, or predicts, a future value by using existing values.",
+        "es": "Calcula o predice un valor futuro basándose en valores existentes.",
+        "fr": "Calcule ou prédit une valeur future à partir de valeurs existantes."
+      },
+      "syntax": {
+        "google": "=FORECAST(...)"
+      },
+      "example": {
+        "pt": "=FORECAST(...)"
+      },
+      "openoffice_es": "FORECAST",
+      "openoffice_fr": "FORECAST",
+      "aliases": [
+        "FORECAST",
+        "PREVISÃO",
+        "PRONOSTICO",
+        "PREVISION"
+      ]
+    },
+    {
+      "id": "AVERAGEIFS",
+      "category": "Estatística",
+      "excel": "AVERAGEIFS",
+      "openoffice_pt": "MÉDIA.SES",
+      "google": "AVERAGEIFS",
+      "description": {
+        "pt": "Retorna a média de todas as células que atendem a múltiplos critérios.",
+        "en": "Returns the average of all cells that meet multiple criteria.",
+        "es": "Devuelve el promedio de todas las celdas que cumplen múltiples criterios.",
+        "fr": "Renvoie la moyenne de toutes les cellules répondant à plusieurs critères."
+      },
+      "syntax": {
+        "google": "=AVERAGEIFS(...)"
+      },
+      "example": {
+        "pt": "=AVERAGEIFS(...)"
+      },
+      "openoffice_es": "AVERAGEIFS",
+      "openoffice_fr": "AVERAGEIFS",
+      "aliases": [
+        "AVERAGEIFS",
+        "MÉDIA.SES",
+        "PROMEDIO.SI.CONJUNTO",
+        "MOYENNE.SI.ENS"
+      ]
+    },
+    {
+      "id": "MEDIAN",
+      "category": "Estatística",
+      "excel": "MEDIAN",
+      "openoffice_pt": "MED",
+      "google": "MEDIAN",
+      "description": {
+        "pt": "Retorna a mediana dos números indicados.",
+        "en": "Returns the median of the given numbers.",
+        "es": "Devuelve la mediana de los números dados.",
+        "fr": "Renvoie la médiane des nombres donnés."
+      },
+      "syntax": {
+        "google": "=MEDIAN(...)"
+      },
+      "example": {
+        "pt": "=MEDIAN(...)"
+      },
+      "openoffice_es": "MEDIAN",
+      "openoffice_fr": "MEDIAN",
+      "aliases": [
+        "MEDIAN",
+        "MED",
+        "MEDIANA",
+        "MEDIANE"
+      ]
+    },
+    {
+      "id": "BIN2DEC",
+      "category": "Engenharia",
+      "excel": "BIN2DEC",
+      "openoffice_pt": "BINADEC",
+      "google": "BIN2DEC",
+      "description": {
+        "pt": "Converte um número binário assinado em decimal.",
+        "en": "Converts a signed binary number to decimal.",
+        "es": "Convierte un número binario a decimal.",
+        "fr": "Convertit un nombre binaire en décimal."
+      },
+      "syntax": {
+        "google": "=BIN2DEC(...)"
+      },
+      "example": {
+        "pt": "=BIN2DEC(...)"
+      },
+      "openoffice_es": "BIN2DEC",
+      "openoffice_fr": "BIN2DEC",
+      "aliases": [
+        "BIN2DEC",
+        "BINADEC"
+      ]
+    },
+    {
+      "id": "DEC2HEX",
+      "category": "Engenharia",
+      "excel": "DEC2HEX",
+      "openoffice_pt": "DECAHEX",
+      "google": "DEC2HEX",
+      "description": {
+        "pt": "Converte um número decimal em hexadecimal.",
+        "en": "Converts a decimal number to hexadecimal.",
+        "es": "Convierte un número decimal a hexadecimal.",
+        "fr": "Convertit un nombre décimal en hexadécimal."
+      },
+      "syntax": {
+        "google": "=DEC2HEX(...)"
+      },
+      "example": {
+        "pt": "=DEC2HEX(...)"
+      },
+      "openoffice_es": "DEC2HEX",
+      "openoffice_fr": "DEC2HEX",
+      "aliases": [
+        "DEC2HEX",
+        "DECAHEX"
+      ]
+    },
+    {
+      "id": "DELTA",
+      "category": "Engenharia",
+      "excel": "DELTA",
+      "openoffice_pt": "DELTA",
+      "google": "DELTA",
+      "description": {
+        "pt": "Testa se dois valores são iguais.",
+        "en": "Tests whether two values are equal.",
+        "es": "Comprueba si dos valores son iguales.",
+        "fr": "Teste si deux valeurs sont égales."
+      },
+      "syntax": {
+        "google": "=DELTA(...)"
+      },
+      "example": {
+        "pt": "=DELTA(...)"
+      },
+      "openoffice_es": "DELTA",
+      "openoffice_fr": "DELTA",
+      "aliases": [
+        "DELTA"
+      ]
+    },
+    {
+      "id": "GESTEP",
+      "category": "Engenharia",
+      "excel": "GESTEP",
+      "openoffice_pt": "DEGRAU",
+      "google": "GESTEP",
+      "description": {
+        "pt": "Testa se um número é maior que um valor limite.",
+        "en": "Tests whether a number is greater than a threshold value.",
+        "es": "Comprueba si un número es mayor que un valor límite.",
+        "fr": "Teste si un nombre est supérieur à une valeur de seuil."
+      },
+      "syntax": {
+        "google": "=GESTEP(...)"
+      },
+      "example": {
+        "pt": "=GESTEP(...)"
+      },
+      "openoffice_es": "GESTEP",
+      "openoffice_fr": "GESTEP",
+      "aliases": [
+        "GESTEP",
+        "DEGRAU"
+      ]
+    },
+    {
+      "id": "ISERR",
+      "category": "Informação",
+      "excel": "ISERR",
+      "openoffice_pt": "ÉERR",
+      "google": "ISERR",
+      "description": {
+        "pt": "Verifica se um valor é um erro (exceto #N/D).",
+        "en": "Checks whether a value is an error (except #N/A).",
+        "es": "Comprueba si un valor es un error (excepto #N/A).",
+        "fr": "Vérifie si une valeur est une erreur (sauf #N/A)."
+      },
+      "syntax": {
+        "google": "=ISERR(...)"
+      },
+      "example": {
+        "pt": "=ISERR(...)"
+      },
+      "openoffice_es": "ISERR",
+      "openoffice_fr": "ISERR",
+      "aliases": [
+        "ISERR",
+        "ÉERR",
+        "ESERR",
+        "ESTERR"
+      ]
+    },
+    {
+      "id": "ISLOGICAL",
+      "category": "Informação",
+      "excel": "ISLOGICAL",
+      "openoffice_pt": "ÉLÓGICO",
+      "google": "ISLOGICAL",
+      "description": {
+        "pt": "Verifica se um valor é um valor lógico.",
+        "en": "Checks whether a value is a logical value.",
+        "es": "Comprueba si un valor es lógico.",
+        "fr": "Vérifie si une valeur est une valeur logique."
+      },
+      "syntax": {
+        "google": "=ISLOGICAL(...)"
+      },
+      "example": {
+        "pt": "=ISLOGICAL(...)"
+      },
+      "openoffice_es": "ISLOGICAL",
+      "openoffice_fr": "ISLOGICAL",
+      "aliases": [
+        "ISLOGICAL",
+        "ÉLÓGICO",
+        "ESLOGICO",
+        "ESTLOGIQUE"
+      ]
+    },
+    {
+      "id": "ISTEXT",
+      "category": "Informação",
+      "excel": "ISTEXT",
+      "openoffice_pt": "ÉTEXTO",
+      "google": "ISTEXT",
+      "description": {
+        "pt": "Verifica se um valor é texto.",
+        "en": "Checks whether a value is text.",
+        "es": "Comprueba si un valor es texto.",
+        "fr": "Vérifie si une valeur est du texte."
+      },
+      "syntax": {
+        "google": "=ISTEXT(...)"
+      },
+      "example": {
+        "pt": "=ISTEXT(...)"
+      },
+      "openoffice_es": "ISTEXT",
+      "openoffice_fr": "ISTEXT",
+      "aliases": [
+        "ISTEXT",
+        "ÉTEXTO",
+        "ESTEXTO",
+        "ESTTEXTE"
+      ]
+    },
+    {
+      "id": "ISNONTEXT",
+      "category": "Informação",
+      "excel": "ISNONTEXT",
+      "openoffice_pt": "ÉNAOTEXTO",
+      "google": "ISNONTEXT",
+      "description": {
+        "pt": "Verifica se um valor não é texto.",
+        "en": "Checks whether a value is not text.",
+        "es": "Comprueba si un valor no es texto.",
+        "fr": "Vérifie si une valeur n'est pas du texte."
+      },
+      "syntax": {
+        "google": "=ISNONTEXT(...)"
+      },
+      "example": {
+        "pt": "=ISNONTEXT(...)"
+      },
+      "openoffice_es": "ISNONTEXT",
+      "openoffice_fr": "ISNONTEXT",
+      "aliases": [
+        "ISNONTEXT",
+        "ÉNAOTEXTO",
+        "ESNOTEXTO",
+        "ESTNONTEXT"
+      ]
+    },
+    {
+      "id": "TYPE",
+      "category": "Informação",
+      "excel": "TYPE",
+      "openoffice_pt": "TIPO",
+      "google": "TYPE",
+      "description": {
+        "pt": "Retorna um número que representa o tipo de dados de um valor.",
+        "en": "Returns a number representing the data type of a value.",
+        "es": "Devuelve un número que representa el tipo de datos de un valor.",
+        "fr": "Renvoie un nombre représentant le type de données d'une valeur."
+      },
+      "syntax": {
+        "google": "=TYPE(...)"
+      },
+      "example": {
+        "pt": "=TYPE(...)"
+      },
+      "openoffice_es": "TYPE",
+      "openoffice_fr": "TYPE",
+      "aliases": [
+        "TYPE",
+        "TIPO"
+      ]
+    },
+    {
+      "id": "NA",
+      "category": "Informação",
+      "excel": "NA",
+      "openoffice_pt": "NÃO.DISP",
+      "google": "NA",
+      "description": {
+        "pt": "Retorna o valor de erro #N/D.",
+        "en": "Returns the error value #N/A.",
+        "es": "Devuelve el valor de error #N/A.",
+        "fr": "Renvoie la valeur d'erreur #N/A."
+      },
+      "syntax": {
+        "google": "=NA(...)"
+      },
+      "example": {
+        "pt": "=NA(...)"
+      },
+      "openoffice_es": "NA",
+      "openoffice_fr": "NA",
+      "aliases": [
+        "NA",
+        "NÃO.DISP",
+        "NO.DISP",
+        "NA"
+      ]
+    },
+    {
+      "id": "FLOOR",
+      "category": "Matemática",
+      "excel": "FLOOR",
+      "openoffice_pt": "ARRED.PARA.BAIXO",
+      "google": "FLOOR",
+      "description": {
+        "pt": "Arredonda um número para baixo, aproximando-o de zero.",
+        "en": "Rounds a number down, toward zero.",
+        "es": "Redondea un número hacia abajo, hacia el cero.",
+        "fr": "Arrondit un nombre à l'inférieur, vers zéro."
+      },
+      "syntax": {
+        "google": "=FLOOR(...)"
+      },
+      "example": {
+        "pt": "=FLOOR(...)"
+      },
+      "openoffice_es": "FLOOR",
+      "openoffice_fr": "FLOOR",
+      "aliases": [
+        "FLOOR",
+        "ARRED.PARA.BAIXO",
+        "MULTIPLO.INFERIOR",
+        "PLANCHER"
+      ]
+    },
+    {
+      "id": "CEILING",
+      "category": "Matemática",
+      "excel": "CEILING",
+      "openoffice_pt": "TETO",
+      "google": "CEILING",
+      "description": {
+        "pt": "Arredonda um número para cima, para o número inteiro mais próximo ou para o múltiplo mais próximo de significância.",
+        "en": "Rounds a number up, to the nearest integer or to the nearest multiple of significance.",
+        "es": "Redondea un número hacia arriba al entero más cercano o al múltiplo de significancia más cercano.",
+        "fr": "Arrondit un nombre au supérieur, à l'entier le plus proche ou au multiple le plus proche."
+      },
+      "syntax": {
+        "google": "=CEILING(...)"
+      },
+      "example": {
+        "pt": "=CEILING(...)"
+      },
+      "openoffice_es": "CEILING",
+      "openoffice_fr": "CEILING",
+      "aliases": [
+        "CEILING",
+        "TETO",
+        "MULTIPLO.SUPERIOR",
+        "PLAFOND"
+      ]
+    },
+    {
+      "id": "NPV",
+      "category": "Financeiro",
+      "excel": "NPV",
+      "openoffice_pt": "VPL",
+      "google": "NPV",
+      "description": {
+        "pt": "Calcula o valor líquido atual de um investimento.",
+        "en": "Calculates the net present value of an investment.",
+        "es": "Calcula el valor neto actual de una inversión.",
+        "fr": "Calcule la valeur actuelle nette d'un investissement."
+      },
+      "syntax": {
+        "google": "=NPV(discount_rate, value1, [value2, ...])"
+      },
+      "example": {
+        "pt": "=VPL(0,1; 100; 200)"
+      },
+      "openoffice_es": "VNA",
+      "openoffice_fr": "VAN",
+      "aliases": [
+        "NPV",
+        "VPL",
+        "VNA",
+        "VAN"
+      ]
+    },
+    {
+      "id": "FV",
+      "category": "Financeiro",
+      "excel": "FV",
+      "openoffice_pt": "VF",
+      "google": "FV",
+      "description": {
+        "pt": "Calcula o valor futuro de um investimento.",
+        "en": "Calculates the future value of an investment.",
+        "es": "Calcula el valor futuro de una inversión.",
+        "fr": "Calcule la valeur future d'un investissement."
+      },
+      "syntax": {
+        "google": "=FV(rate, number_of_periods, payment_amount)"
+      },
+      "example": {
+        "pt": "=VF(0,05; 12; -100)"
+      },
+      "openoffice_es": "VF",
+      "openoffice_fr": "VC",
+      "aliases": [
+        "FV",
+        "VF",
+        "VC"
+      ]
+    },
+    {
+      "id": "PV",
+      "category": "Financeiro",
+      "excel": "PV",
+      "openoffice_pt": "VP",
+      "google": "PV",
+      "description": {
+        "pt": "Calcula o valor atual de um investimento.",
+        "en": "Calculates the present value of an investment.",
+        "es": "Calcula el valor actual de una inversión.",
+        "fr": "Calcule la valeur actuelle d'un investissement."
+      },
+      "syntax": {
+        "google": "=PV(rate, number_of_periods, payment_amount)"
+      },
+      "example": {
+        "pt": "=VP(0,08; 10; -500)"
+      },
+      "openoffice_es": "VA",
+      "openoffice_fr": "VA",
+      "aliases": [
+        "PV",
+        "VP",
+        "VA"
+      ]
+    },
+    {
+      "id": "RATE",
+      "category": "Financeiro",
+      "excel": "RATE",
+      "openoffice_pt": "TAXA",
+      "google": "RATE",
+      "description": {
+        "pt": "Calcula a taxa de juros por período de uma anuidade.",
+        "en": "Calculates the interest rate per period of an annuity.",
+        "es": "Calcula la tasa de interés por periodo de una anualidad.",
+        "fr": "Calcule le taux d'intérêt par période d'une annuité."
+      },
+      "syntax": {
+        "google": "=RATE(number_of_periods, payment_amount, present_value)"
+      },
+      "example": {
+        "pt": "=TAXA(12; -100; 1000)"
+      },
+      "openoffice_es": "TASA",
+      "openoffice_fr": "TAUX",
+      "aliases": [
+        "RATE",
+        "TAXA",
+        "TASA",
+        "TAUX"
+      ]
+    },
+    {
+      "id": "NPER",
+      "category": "Financeiro",
+      "excel": "NPER",
+      "openoffice_pt": "NPER",
+      "google": "NPER",
+      "description": {
+        "pt": "Calcula o número de períodos de um investimento.",
+        "en": "Calculates the number of periods for an investment.",
+        "es": "Calcula el número de períodos de una inversión.",
+        "fr": "Calcule le nombre de périodes d'un investissement."
+      },
+      "syntax": {
+        "google": "=NPER(rate, payment_amount, present_value)"
+      },
+      "example": {
+        "pt": "=NPER(0,01; -150; 5000)"
+      },
+      "openoffice_es": "NPER",
+      "openoffice_fr": "NPM",
+      "aliases": [
+        "NPER",
+        "NPM"
+      ]
+    }
+  ]
+}

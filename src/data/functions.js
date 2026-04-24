@@ -1,4 +1,4 @@
-import raw from '../../../SABER_PLANILHAS_FINAL.json'
+import raw from './SABER_PLANILHAS_FINAL.json'
 
 export const categories = raw.categories
 export const categoryI18n = raw.category_i18n
