@@ -1,7 +1,7 @@
 import React, { useState, useMemo } from 'react'
 import { searchFunctions, getOOName, getOOSyntax, isUnavailable } from '../data/functions'
 
-export default function SheetsDoctor({ lang, ui }) {
+export default function SheetsDoctor({ lang, ui, onNavigate }) {
   const [open, setOpen] = useState(false)
   const [query, setQuery] = useState('')
 
@@ -22,7 +22,7 @@ export default function SheetsDoctor({ lang, ui }) {
       </button>
 
       {open && (
-        <div className="fixed bottom-20 right-6 z-50 w-80 max-h-[70vh] flex flex-col rounded-2xl border-2 border-black bg-[#131613] shadow-2xl overflow-hidden">
+        <div className="fixed bottom-20 right-6 z-50 w-96 sm:w-[420px] max-h-[70vh] flex flex-col rounded-2xl border-2 border-black bg-[#131613] shadow-2xl overflow-hidden">
           <div className="flex items-center justify-between px-4 py-3 border-b border-[#243424] bg-[#1c201c]">
             <div>
               <span className="font-bold text-[#27ae60] text-sm">{ui.doctorTitle}</span>
@@ -51,40 +51,58 @@ export default function SheetsDoctor({ lang, ui }) {
               const oo = getOOName(fn, lang)
               return (
                 <div key={fn.id} className="mb-3 rounded-xl border border-[#243424] bg-[#1c201c] overflow-hidden">
-                  <div className="px-3 py-2 bg-[#131613] border-b border-[#243424]">
-                    <span className="text-[#8aaa8d] text-xs font-medium">{fn.description?.[lang]}</span>
-                  </div>
                   <div className="px-3 py-2 border-b border-[#243424]/50">
                     <span className="text-[10px] font-bold text-[#22d3ee] uppercase tracking-wider">Excel</span>
                     {isUnavailable(fn.excel)
                       ? <div className="text-[#8aaa8d] text-xs italic mt-0.5">{ui.notAvailable}</div>
                       : <>
-                          <div className="font-mono text-sm text-[#22d3ee] font-bold mt-0.5">{fn.excel}</div>
+                          <div className="font-mono text-sm font-bold mt-0.5">
+                            <button onClick={() => { onNavigate('excel', fn.id); setOpen(false) }}
+                              className="text-[#22d3ee] hover:underline text-left">
+                              {fn.excel}
+                            </button>
+                          </div>
                           <div className="font-mono text-xs text-[#4a7a8a] mt-0.5 break-all">{fn.syntax?.excel}</div>
                         </>}
                   </div>
                   <div className="px-3 py-2 border-b border-[#243424]/50">
-                    <span className="text-[10px] font-bold text-[#fb923c] uppercase tracking-wider">OpenOffice</span>
+                    <span className="text-[10px] font-bold text-[#facc15] uppercase tracking-wider">OpenOffice</span>
                     {!oo || isUnavailable(oo)
                       ? <div className="text-[#8aaa8d] text-xs italic mt-0.5">{ui.notAvailable}</div>
                       : <>
-                          <div className="font-mono text-sm text-[#fb923c] font-bold mt-0.5">{oo}</div>
-                          <div className="font-mono text-xs text-[#7a5a3a] mt-0.5 break-all">{getOOSyntax(fn, lang)}</div>
+                          <div className="font-mono text-sm font-bold mt-0.5">
+                            <button onClick={() => { onNavigate('openoffice', fn.id); setOpen(false) }}
+                              className="text-[#facc15] hover:underline text-left">
+                              {oo}
+                            </button>
+                          </div>
+                          <div className="font-mono text-xs text-[#5a5010] mt-0.5 break-all">{getOOSyntax(fn, lang)}</div>
                         </>}
                   </div>
-                  <div className="px-3 py-2">
+                  <div className="px-3 py-2 border-b border-[#243424]/50">
                     <div className="flex items-center gap-1.5">
-                      <span className="text-[10px] font-bold text-[#e67e22] uppercase tracking-wider">Google Sheets</span>
+                      <span className="text-[10px] font-bold text-[#ea590c] uppercase tracking-wider">Google Sheets</span>
                       {fn.google_exclusive && (
-                        <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-[#3a1a00] text-[#e67e22]">{ui.googleOnly}</span>
+                        <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full bg-[#3a1a00] text-[#ea590c]">{ui.googleOnly}</span>
                       )}
                     </div>
                     {isUnavailable(fn.google)
                       ? <div className="text-[#8aaa8d] text-xs italic mt-0.5">{ui.notAvailable}</div>
                       : <>
-                          <div className="font-mono text-sm text-[#e67e22] font-bold mt-0.5">{fn.google}</div>
-                          <div className="font-mono text-xs text-[#6a4a1a] mt-0.5 break-all">{fn.syntax?.google}</div>
+                          <div className="font-mono text-sm font-bold mt-0.5">
+                            <button onClick={() => { onNavigate('google', fn.id); setOpen(false) }}
+                              className="text-[#ea590c] hover:underline text-left">
+                              {fn.google}
+                            </button>
+                          </div>
+                          <div className="font-mono text-xs text-[#6a2a0a] mt-0.5 break-all">{fn.syntax?.google}</div>
                         </>}
+                  </div>
+                  <div className="px-3 py-2 border-t border-[#243424]/50">
+                    <span className="text-[10px] font-bold text-[#27ae60] uppercase tracking-wider">Excel Original</span>
+                    {isUnavailable(fn.excel)
+                      ? <div className="text-[#8aaa8d] text-xs italic mt-0.5">{ui.notAvailable}</div>
+                      : <div className="font-mono text-sm font-bold text-[#27ae60] mt-0.5">{fn.excel}</div>}
                   </div>
                 </div>
               )
