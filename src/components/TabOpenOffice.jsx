@@ -34,7 +34,7 @@ export default function TabOpenOffice({ lang, ui, favorites, onToggleFavorite, f
               key={fn.id} fnId={fn.id} platform="openoffice"
               name={ooName} description={fn.description?.[lang]}
               syntax={ooSyntax} example={fn.example?.[lang]}
-              badges={[]} accentColor="#fb923c"
+              badges={[]} accentColor="#facc15"
               syntaxLabel={ui.syntax} exampleLabel={ui.example}
               isFavorited={fav} onToggleFavorite={onToggleFavorite}
               favDisabled={!fav && favDisabled}

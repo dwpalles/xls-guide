@@ -1,7 +1,7 @@
 import React, { useState, useMemo } from 'react'
-import { functions, getOOName, isUnavailable, buildDocUrl } from '../data/functions'
+import { functions, getOOName, isUnavailable } from '../data/functions'
 
-export default function TabCompare({ lang, ui }) {
+export default function TabCompare({ lang, ui, onNavigate }) {
   const [search, setSearch] = useState('')
 
   const results = useMemo(() => {
@@ -29,6 +29,7 @@ export default function TabCompare({ lang, ui }) {
           value={search}
           onChange={e => setSearch(e.target.value)}
           placeholder={ui.comparePlaceholder}
+          autoComplete="off"
           className="w-full bg-[#0c0e0c] border border-[#243424] rounded-xl pl-9 pr-4 py-3 text-[#f1f5f0] placeholder-[#8aaa8d] focus:outline-none focus:border-[#27ae60] transition-colors"
           autoFocus
         />
@@ -48,9 +49,10 @@ export default function TabCompare({ lang, ui }) {
           <table className="w-full text-sm">
             <thead>
               <tr className="border-b border-[#243424]">
-                <th className="text-left px-4 py-3 text-[#22d3ee] font-semibold bg-[#1c201c]">Excel</th>
-                <th className="text-left px-4 py-3 text-[#fb923c] font-semibold bg-[#1c201c]">OpenOffice</th>
-                <th className="text-left px-4 py-3 text-[#e67e22] font-semibold bg-[#1c201c]">Google Sheets</th>
+                <th className="text-left px-4 py-3 text-[#22d3ee] font-semibold bg-[#1c201c]">{ui.colExcel}</th>
+                <th className="text-left px-4 py-3 text-[#facc15] font-semibold bg-[#1c201c]">{ui.colOO}</th>
+                <th className="text-left px-4 py-3 text-[#ea590c] font-semibold bg-[#1c201c]">{ui.colGoogle}</th>
+                <th className="text-left px-4 py-3 text-[#27ae60] font-semibold bg-[#1c201c]">{ui.colExcelOriginal}</th>
               </tr>
             </thead>
             <tbody>
@@ -59,31 +61,30 @@ export default function TabCompare({ lang, ui }) {
                 return (
                   <tr key={fn.id} className={`border-b border-[#243424] last:border-0 ${i % 2 === 0 ? 'bg-[#131613]' : 'bg-[#1c201c]/60'}`}>
                     <td className="px-4 py-3">
-                      {excelUnavail(fn)
-                        ? <span className="text-[#8aaa8d] italic text-xs">{ui.notAvailable}</span>
-                        : <a href={buildDocUrl('excel', fn.excel)} target="_blank" rel="noopener noreferrer"
-                            className="font-mono text-[#22d3ee] hover:underline font-medium">{fn.excel}</a>}
+                      {excelUnavail(fn) ? <span className="text-[#8aaa8d] italic text-xs">{ui.notAvailable}</span>
+                        : <button onClick={() => onNavigate('excel', fn.id)}
+                            className="font-mono text-[#22d3ee] hover:underline font-medium text-left">{fn.excel}</button>}
                     </td>
                     <td className="px-4 py-3">
-                      {ooUnavail(fn)
-                        ? <span className="text-[#8aaa8d] italic text-xs">{ui.notAvailable}</span>
-                        : <a href={buildDocUrl('openoffice', ooName)} target="_blank" rel="noopener noreferrer"
-                            className="font-mono text-[#fb923c] hover:underline font-medium">{ooName}</a>}
+                      {ooUnavail(fn) ? <span className="text-[#8aaa8d] italic text-xs">{ui.notAvailable}</span>
+                        : <button onClick={() => onNavigate('openoffice', fn.id)}
+                            className="font-mono text-[#facc15] hover:underline font-medium text-left">{ooName}</button>}
                     </td>
                     <td className="px-4 py-3">
-                      {googleUnavail(fn)
-                        ? <span className="text-[#8aaa8d] italic text-xs">{ui.notAvailable}</span>
-                        : (
-                          <div className="flex items-center gap-2">
-                            <a href={buildDocUrl('google', fn.google)} target="_blank" rel="noopener noreferrer"
-                              className="font-mono text-[#e67e22] hover:underline font-medium">{fn.google}</a>
+                      {googleUnavail(fn) ? <span className="text-[#8aaa8d] italic text-xs">{ui.notAvailable}</span>
+                        : <div className="flex items-center gap-2">
+                            <button onClick={() => onNavigate('google', fn.id)}
+                              className="font-mono text-[#ea590c] hover:underline font-medium text-left">{fn.google}</button>
                             {fn.google_exclusive && (
-                              <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-[#3a1a00] text-[#e67e22]">
+                              <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-[#3a1a00] text-[#ea590c]">
                                 {ui.googleOnly}
                               </span>
                             )}
-                          </div>
-                        )}
+                          </div>}
+                    </td>
+                    <td className="px-4 py-3">
+                      {excelUnavail(fn) ? <span className="text-[#8aaa8d] italic text-xs">{ui.notAvailable}</span>
+                        : <span className="font-mono text-[#27ae60] font-medium">{fn.excel}</span>}
                     </td>
                   </tr>
                 )
@@ -93,12 +94,7 @@ export default function TabCompare({ lang, ui }) {
         </div>
       )}
 
-      {!search && (
-        <div className="text-center py-20 text-[#8aaa8d]">
-          <div className="text-5xl mb-4 opacity-20">⊞</div>
-          <p className="text-sm">{ui.comparePlaceholder}</p>
-        </div>
-      )}
+
     </div>
   )
 }

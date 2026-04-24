@@ -43,6 +43,20 @@ export default function App() {
     })
   }, [])
 
+  const handleNavigate = useCallback((platform, fnId) => {
+    const viewMap = { excel: 'excel', openoffice: 'openoffice', google: 'google' }
+    setView(viewMap[platform] || platform)
+    setTimeout(() => {
+      const el = document.getElementById(`${platform}-${fnId}`)
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' })
+        el.style.transition = 'border-color 0.3s'
+        el.style.borderColor = '#27ae60'
+        setTimeout(() => { el.style.borderColor = '' }, 1500)
+      }
+    }, 120)
+  }, [])
+
   const favDisabled = favorites.length >= MAX_FAVORITES
 
   const favProps = { favorites, onToggleFavorite: handleToggleFavorite, favDisabled }
@@ -51,7 +65,15 @@ export default function App() {
     <div className="min-h-screen flex flex-col bg-[#121212]">
       <Header lang={lang} setLang={setLang} />
 
-      <main className="mx-auto w-full max-w-7xl px-4 py-6 flex-1">
+      <main className="mx-auto w-full max-w-7xl px-4 py-6 flex-1 relative">
+        {/* Watermark */}
+        <div
+          className="absolute inset-0 flex items-center justify-center pointer-events-none select-none z-0"
+          style={{ opacity: 0.07 }}
+        >
+          <img src="/why_card_dark.png" alt="" className="w-72" draggable="false" />
+        </div>
+
         <NavPills
           nav={ui.nav}
           navKeys={ui.navKeys}
@@ -60,17 +82,17 @@ export default function App() {
           favCount={favorites.length}
         />
 
-        <div key={view}>
+        <div key={view} className="relative z-10">
           {view === 'favorites'  && <TabFavorites  lang={lang} ui={ui} {...favProps} />}
           {view === 'excel'      && <TabExcel      lang={lang} ui={ui} {...favProps} />}
           {view === 'openoffice' && <TabOpenOffice lang={lang} ui={ui} {...favProps} />}
           {view === 'google'     && <TabGoogle     lang={lang} ui={ui} {...favProps} />}
-          {view === 'compare'    && <TabCompare    lang={lang} ui={ui} />}
+          {view === 'compare'    && <TabCompare    lang={lang} ui={ui} onNavigate={handleNavigate} />}
         </div>
       </main>
 
       <Footer />
-      <SheetsDoctor lang={lang} ui={ui} />
+      <SheetsDoctor lang={lang} ui={ui} onNavigate={handleNavigate} />
     </div>
   )
 }

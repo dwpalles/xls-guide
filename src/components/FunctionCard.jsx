@@ -9,7 +9,7 @@ export default function FunctionCard({
   const [expanded, setExpanded] = useState(false)
 
   return (
-    <div className="card-enter rounded-xl border border-[#243424] bg-[#1c201c] p-4 flex flex-col gap-3 hover:border-[#2e482e] transition-colors">
+    <div id={`${platform}-${fnId}`} className="card-enter rounded-xl border border-[#243424] bg-[#1c201c] p-4 flex flex-col gap-3 hover:border-[#2e482e] transition-colors">
       <div className="flex items-start justify-between gap-2">
         <span className="font-mono text-base font-bold" style={{ color: accentColor }}>
           {name}
