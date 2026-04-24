@@ -7,7 +7,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['why_card_dark.png'],
+      includeAssets: ['icon-192.png', 'icon-512.png', 'why_card_dark.png'],
       manifest: {
         name: 'SHEETS.ref — Why Solutions',
         short_name: 'SHEETS.ref',
@@ -20,12 +20,12 @@ export default defineConfig({
         start_url: '/',
         icons: [
           {
-            src: 'why_card_dark.png',
+            src: 'icon-192.png',
             sizes: '192x192',
             type: 'image/png'
           },
           {
-            src: 'why_card_dark.png',
+            src: 'icon-512.png',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'any maskable'
