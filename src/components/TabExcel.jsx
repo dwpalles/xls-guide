@@ -6,6 +6,9 @@ import FunctionCard from './FunctionCard'
 export default function TabExcel({ lang, ui, favorites, onToggleFavorite, favDisabled }) {
   const [category, setCategory] = useState('all')
 
+  // Retorna o nome Excel localizado pelo idioma ativo
+  const getExcelName = (fn) => fn[`excel_${lang}`] || fn.excel
+
   const filtered = useMemo(() => {
     return functions.filter(fn => {
       if (isUnavailable(fn.excel)) return false
@@ -29,7 +32,7 @@ export default function TabExcel({ lang, ui, favorites, onToggleFavorite, favDis
           return (
             <FunctionCard
               key={fn.id} fnId={fn.id} platform="excel"
-              name={fn.excel} description={fn.description?.[lang]}
+              name={getExcelName(fn)} description={fn.description?.[lang]}
               syntax={fn.syntax?.excel} example={fn.example?.[lang]}
               badges={badges} accentColor="#22d3ee"
               syntaxLabel={ui.syntax} exampleLabel={ui.example}

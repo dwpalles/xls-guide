@@ -4,6 +4,9 @@ import { functions, getOOName, isUnavailable } from '../data/functions'
 export default function TabCompare({ lang, ui, onNavigate }) {
   const [search, setSearch] = useState('')
 
+  // Retorna o nome Excel localizado pelo idioma ativo
+  const getExcelName = (fn) => fn[`excel_${lang}`] || fn.excel
+
   const results = useMemo(() => {
     if (!search.trim()) return []
     const q = search.replace(/^=/, '').toUpperCase().trim()
@@ -11,6 +14,9 @@ export default function TabCompare({ lang, ui, onNavigate }) {
       (fn.aliases || []).some(a => a.toUpperCase().includes(q)) ||
       fn.id.toUpperCase().includes(q) ||
       fn.excel?.toUpperCase().includes(q) ||
+      fn.excel_pt?.toUpperCase().includes(q) ||
+      fn.excel_es?.toUpperCase().includes(q) ||
+      fn.excel_fr?.toUpperCase().includes(q) ||
       fn.google?.toUpperCase().includes(q) ||
       fn.openoffice_pt?.toUpperCase().includes(q)
     )
@@ -58,12 +64,13 @@ export default function TabCompare({ lang, ui, onNavigate }) {
             <tbody>
               {results.map((fn, i) => {
                 const ooName = getOOName(fn, lang)
+                const excelName = getExcelName(fn)
                 return (
                   <tr key={fn.id} className={`border-b border-[#243424] last:border-0 ${i % 2 === 0 ? 'bg-[#131613]' : 'bg-[#1c201c]/60'}`}>
                     <td className="px-4 py-3">
                       {excelUnavail(fn) ? <span className="text-[#8aaa8d] italic text-xs">{ui.notAvailable}</span>
                         : <button onClick={() => onNavigate('excel', fn.id)}
-                            className="font-mono text-[#22d3ee] hover:underline font-medium text-left">{fn.excel}</button>}
+                            className="font-mono text-[#22d3ee] hover:underline font-medium text-left">{excelName}</button>}
                     </td>
                     <td className="px-4 py-3">
                       {ooUnavail(fn) ? <span className="text-[#8aaa8d] italic text-xs">{ui.notAvailable}</span>

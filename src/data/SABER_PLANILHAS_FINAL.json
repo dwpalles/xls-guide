@@ -115,7 +115,10 @@
         "SOMA",
         "SUMA",
         "SOMME"
-      ]
+      ],
+      "excel_pt": "SOMA",
+      "excel_es": "SUMA",
+      "excel_fr": "SOMME"
     },
     {
       "id": "AVERAGE",
@@ -151,7 +154,10 @@
         "MÉDIA",
         "PROMEDIO",
         "MOYENNE"
-      ]
+      ],
+      "excel_pt": "MÉDIA",
+      "excel_es": "PROMEDIO",
+      "excel_fr": "MOYENNE"
     },
     {
       "id": "MAX",
@@ -185,7 +191,10 @@
       "aliases": [
         "MAX",
         "MÁXIMO"
-      ]
+      ],
+      "excel_pt": "MÁXIMO",
+      "excel_es": "MAX",
+      "excel_fr": "MAX"
     },
     {
       "id": "MIN",
@@ -219,7 +228,10 @@
       "aliases": [
         "MIN",
         "MÍNIMO"
-      ]
+      ],
+      "excel_pt": "MÍNIMO",
+      "excel_es": "MIN",
+      "excel_fr": "MIN"
     },
     {
       "id": "ROUND",
@@ -255,7 +267,10 @@
         "ARRED",
         "REDONDEAR",
         "ARRONDI"
-      ]
+      ],
+      "excel_pt": "ARRED",
+      "excel_es": "REDONDEAR",
+      "excel_fr": "ARRONDI"
     },
     {
       "id": "ABS",
@@ -288,7 +303,10 @@
       "excel_exclusive": false,
       "aliases": [
         "ABS"
-      ]
+      ],
+      "excel_pt": "ABS",
+      "excel_es": "ABS",
+      "excel_fr": "ABS"
     },
     {
       "id": "SQRT",
@@ -323,7 +341,10 @@
         "SQRT",
         "RAIZ",
         "RACINE"
-      ]
+      ],
+      "excel_pt": "RAIZ",
+      "excel_es": "RAIZ",
+      "excel_fr": "RACINE"
     },
     {
       "id": "POWER",
@@ -359,7 +380,10 @@
         "POTÊNCIA",
         "POTENCIA",
         "PUISSANCE"
-      ]
+      ],
+      "excel_pt": "POTÊNCIA",
+      "excel_es": "POTENCIA",
+      "excel_fr": "PUISSANCE"
     },
     {
       "id": "MOD",
@@ -393,7 +417,10 @@
       "aliases": [
         "MOD",
         "RESIDUO"
-      ]
+      ],
+      "excel_pt": "MOD",
+      "excel_es": "RESIDUO",
+      "excel_fr": "MOD"
     },
     {
       "id": "INT",
@@ -428,7 +455,10 @@
         "INT",
         "ENTERO",
         "ENT"
-      ]
+      ],
+      "excel_pt": "INT",
+      "excel_es": "ENTERO",
+      "excel_fr": "ENT"
     },
     {
       "id": "IF",
@@ -463,7 +493,10 @@
         "IF",
         "SE",
         "SI"
-      ]
+      ],
+      "excel_pt": "SE",
+      "excel_es": "SI",
+      "excel_fr": "SI"
     },
     {
       "id": "AND",
@@ -499,7 +532,10 @@
         "E",
         "Y",
         "ET"
-      ]
+      ],
+      "excel_pt": "E",
+      "excel_es": "Y",
+      "excel_fr": "ET"
     },
     {
       "id": "OR",
@@ -534,7 +570,10 @@
         "OR",
         "OU",
         "O"
-      ]
+      ],
+      "excel_pt": "OU",
+      "excel_es": "O",
+      "excel_fr": "OU"
     },
     {
       "id": "NOT",
@@ -570,7 +609,10 @@
         "NÃO",
         "NO",
         "NON"
-      ]
+      ],
+      "excel_pt": "NÃO",
+      "excel_es": "NO",
+      "excel_fr": "NON"
     },
     {
       "id": "IFERROR",
@@ -606,7 +648,10 @@
         "SEERRO",
         "SI.ERROR",
         "SIERREUR"
-      ]
+      ],
+      "excel_pt": "SEERRO",
+      "excel_es": "SI.ERROR",
+      "excel_fr": "SIERREUR"
     },
     {
       "id": "IFS",
@@ -642,7 +687,10 @@
         "SES",
         "SI.CONJUNTO",
         "SI.CONDITIONS"
-      ]
+      ],
+      "excel_pt": "SES",
+      "excel_es": "SI.CONJUNTO",
+      "excel_fr": "SI.CONDITIONS"
     },
     {
       "id": "VLOOKUP",
@@ -678,7 +726,10 @@
         "PROCV",
         "BUSCARV",
         "RECHERCHEV"
-      ]
+      ],
+      "excel_pt": "PROCV",
+      "excel_es": "BUSCARV",
+      "excel_fr": "RECHERCHEV"
     },
     {
       "id": "HLOOKUP",
@@ -714,7 +765,10 @@
         "PROCH",
         "BUSCARH",
         "RECHERCHEH"
-      ]
+      ],
+      "excel_pt": "PROCH",
+      "excel_es": "BUSCARH",
+      "excel_fr": "RECHERCHEH"
     },
     {
       "id": "INDEX",
@@ -749,7 +803,10 @@
         "INDEX",
         "ÍNDICE",
         "INDICE"
-      ]
+      ],
+      "excel_pt": "ÍNDICE",
+      "excel_es": "INDICE",
+      "excel_fr": "INDEX"
     },
     {
       "id": "MATCH",
@@ -785,7 +842,10 @@
         "CORRESP",
         "COINCIDIR",
         "EQUIV"
-      ]
+      ],
+      "excel_pt": "CORRESP",
+      "excel_es": "COINCIDIR",
+      "excel_fr": "EQUIV"
     },
     {
       "id": "XLOOKUP",
@@ -819,7 +879,10 @@
       "openoffice_available": false,
       "aliases": [
         "XLOOKUP"
-      ]
+      ],
+      "excel_pt": "PROCX",
+      "excel_es": "BUSCARX",
+      "excel_fr": "RECHERCHEX"
     },
     {
       "id": "LEFT",
@@ -855,7 +918,10 @@
         "ESQUERDA",
         "IZQUIERDA",
         "GAUCHE"
-      ]
+      ],
+      "excel_pt": "ESQUERDA",
+      "excel_es": "IZQUIERDA",
+      "excel_fr": "GAUCHE"
     },
     {
       "id": "RIGHT",
@@ -891,7 +957,10 @@
         "DIREITA",
         "DERECHA",
         "DROITE"
-      ]
+      ],
+      "excel_pt": "DIREITA",
+      "excel_es": "DERECHA",
+      "excel_fr": "DROITE"
     },
     {
       "id": "MID",
@@ -927,7 +996,10 @@
         "EXT.TEXTO",
         "EXTRAE",
         "STXT"
-      ]
+      ],
+      "excel_pt": "EXT.TEXTO",
+      "excel_es": "EXTRAE",
+      "excel_fr": "STXT"
     },
     {
       "id": "LEN",
@@ -963,7 +1035,10 @@
         "NÚM.CARACT",
         "LARGO",
         "NBCAR"
-      ]
+      ],
+      "excel_pt": "NÚM.CARACT",
+      "excel_es": "LARGO",
+      "excel_fr": "NBCAR"
     },
     {
       "id": "UPPER",
@@ -999,7 +1074,10 @@
         "MAIÚSCULA",
         "MAYUSC",
         "MAJUSCULE"
-      ]
+      ],
+      "excel_pt": "MAIÚSCULA",
+      "excel_es": "MAYUSC",
+      "excel_fr": "MAJUSCULE"
     },
     {
       "id": "LOWER",
@@ -1035,7 +1113,10 @@
         "MINÚSCULA",
         "MINUSC",
         "MINUSCULE"
-      ]
+      ],
+      "excel_pt": "MINÚSCULA",
+      "excel_es": "MINUSC",
+      "excel_fr": "MINUSCULE"
     },
     {
       "id": "TRIM",
@@ -1071,7 +1152,10 @@
         "ARRUMAR",
         "ESPACIOS",
         "SUPPRESPACE"
-      ]
+      ],
+      "excel_pt": "ARRUMAR",
+      "excel_es": "ESPACIOS",
+      "excel_fr": "SUPPRESPACE"
     },
     {
       "id": "CONCATENATE",
@@ -1106,7 +1190,10 @@
         "CONCATENATE",
         "CONCATENAR",
         "CONCATENER"
-      ]
+      ],
+      "excel_pt": "CONCATENAR",
+      "excel_es": "CONCATENAR",
+      "excel_fr": "CONCATENER"
     },
     {
       "id": "SUBSTITUTE",
@@ -1142,7 +1229,10 @@
         "SUBSTITUIR",
         "SUSTITUIR",
         "SUBSTITUE"
-      ]
+      ],
+      "excel_pt": "SUBSTITUIR",
+      "excel_es": "SUSTITUIR",
+      "excel_fr": "SUBSTITUE"
     },
     {
       "id": "TEXT",
@@ -1177,7 +1267,10 @@
         "TEXT",
         "TEXTO",
         "TEXTE"
-      ]
+      ],
+      "excel_pt": "TEXTO",
+      "excel_es": "TEXTO",
+      "excel_fr": "TEXTE"
     },
     {
       "id": "TODAY",
@@ -1214,7 +1307,10 @@
         "HOY",
         "AUJOURD'HUI",
         "AUJOURDHUI"
-      ]
+      ],
+      "excel_pt": "HOJE",
+      "excel_es": "HOY",
+      "excel_fr": "AUJOURDHUI"
     },
     {
       "id": "NOW",
@@ -1250,7 +1346,10 @@
         "AGORA",
         "AHORA",
         "MAINTENANT"
-      ]
+      ],
+      "excel_pt": "AGORA",
+      "excel_es": "AHORA",
+      "excel_fr": "MAINTENANT"
     },
     {
       "id": "DATE",
@@ -1285,7 +1384,10 @@
         "DATE",
         "DATA",
         "FECHA"
-      ]
+      ],
+      "excel_pt": "DATA",
+      "excel_es": "FECHA",
+      "excel_fr": "DATE"
     },
     {
       "id": "YEAR",
@@ -1322,7 +1424,10 @@
         "AÑO",
         "ANNEE",
         "ANNÉE"
-      ]
+      ],
+      "excel_pt": "ANO",
+      "excel_es": "AÑO",
+      "excel_fr": "ANNEE"
     },
     {
       "id": "MONTH",
@@ -1358,7 +1463,10 @@
         "MÊS",
         "MES",
         "MOIS"
-      ]
+      ],
+      "excel_pt": "MÊS",
+      "excel_es": "MES",
+      "excel_fr": "MOIS"
     },
     {
       "id": "DAY",
@@ -1393,7 +1501,10 @@
         "DAY",
         "DIA",
         "JOUR"
-      ]
+      ],
+      "excel_pt": "DIA",
+      "excel_es": "DIA",
+      "excel_fr": "JOUR"
     },
     {
       "id": "DATEDIF",
@@ -1428,7 +1539,10 @@
         "DATEDIF",
         "DATADIF",
         "SIFECHA"
-      ]
+      ],
+      "excel_pt": "DATADIF",
+      "excel_es": "SIFECHA",
+      "excel_fr": "DATEDIF"
     },
     {
       "id": "COUNT",
@@ -1464,7 +1578,10 @@
         "CONT.NÚM",
         "CONTAR",
         "NB"
-      ]
+      ],
+      "excel_pt": "CONT.NÚM",
+      "excel_es": "CONTAR",
+      "excel_fr": "NB"
     },
     {
       "id": "COUNTA",
@@ -1500,7 +1617,10 @@
         "CONT.VALORES",
         "CONTARA",
         "NBVAL"
-      ]
+      ],
+      "excel_pt": "CONT.VALORES",
+      "excel_es": "CONTARA",
+      "excel_fr": "NBVAL"
     },
     {
       "id": "COUNTIF",
@@ -1536,7 +1656,10 @@
         "CONT.SE",
         "CONTAR.SI",
         "NB.SI"
-      ]
+      ],
+      "excel_pt": "CONT.SE",
+      "excel_es": "CONTAR.SI",
+      "excel_fr": "NB.SI"
     },
     {
       "id": "SUMIF",
@@ -1572,7 +1695,10 @@
         "SOMASE",
         "SUMAR.SI",
         "SOMME.SI"
-      ]
+      ],
+      "excel_pt": "SOMASE",
+      "excel_es": "SUMAR.SI",
+      "excel_fr": "SOMME.SI"
     },
     {
       "id": "RANK",
@@ -1608,7 +1734,10 @@
         "ORDEM",
         "JERARQUIA",
         "RANG"
-      ]
+      ],
+      "excel_pt": "ORDEM",
+      "excel_es": "JERARQUIA",
+      "excel_fr": "RANG"
     },
     {
       "id": "PMT",
@@ -1644,7 +1773,10 @@
         "PGTO",
         "PAGO",
         "VPM"
-      ]
+      ],
+      "excel_pt": "PGTO",
+      "excel_es": "PAGO",
+      "excel_fr": "VPM"
     },
     {
       "id": "ISBLANK",
@@ -1680,7 +1812,10 @@
         "ÉCÉL.VAZIA",
         "ESBLANCO",
         "ESTVIDE"
-      ]
+      ],
+      "excel_pt": "É.CÉL.VAZIA",
+      "excel_es": "ESBLANCO",
+      "excel_fr": "ESTVIDE"
     },
     {
       "id": "ISNUMBER",
@@ -1716,7 +1851,10 @@
         "É.NÚM",
         "ESNUMERO",
         "ESTNUM"
-      ]
+      ],
+      "excel_pt": "É.NÚM",
+      "excel_es": "ESNUMERO",
+      "excel_fr": "ESTNUM"
     },
     {
       "id": "QUERY",
@@ -1750,7 +1888,10 @@
       "openoffice_available": false,
       "aliases": [
         "QUERY"
-      ]
+      ],
+      "excel_pt": "— (não disponível)",
+      "excel_es": "— (não disponível)",
+      "excel_fr": "— (não disponível)"
     },
     {
       "id": "IMPORTRANGE",
@@ -1784,7 +1925,10 @@
       "openoffice_available": false,
       "aliases": [
         "IMPORTRANGE"
-      ]
+      ],
+      "excel_pt": "— (não disponível)",
+      "excel_es": "— (não disponível)",
+      "excel_fr": "— (não disponível)"
     },
     {
       "id": "ARRAYFORMULA",
@@ -1817,7 +1961,10 @@
       "excel_exclusive": false,
       "aliases": [
         "ARRAYFORMULA"
-      ]
+      ],
+      "excel_pt": "N/A (usa Ctrl+Shift+Enter no Excel antigo)",
+      "excel_es": "N/A (usa Ctrl+Shift+Enter no Excel antigo)",
+      "excel_fr": "N/A (usa Ctrl+Shift+Enter no Excel antigo)"
     },
     {
       "id": "BIN2HEX",
@@ -1842,7 +1989,10 @@
       "aliases": [
         "BIN2HEX",
         "BINAHEX"
-      ]
+      ],
+      "excel_pt": "BIN2HEX",
+      "excel_es": "BIN.A.HEX",
+      "excel_fr": "BINHEX"
     },
     {
       "id": "COMPLEX",
@@ -1868,7 +2018,10 @@
         "COMPLEX",
         "COMPLEXO",
         "COMPLEXE"
-      ]
+      ],
+      "excel_pt": "COMPLEX",
+      "excel_es": "COMPLEJO",
+      "excel_fr": "COMPLEXE"
     },
     {
       "id": "ISERROR",
@@ -1895,7 +2048,10 @@
         "ÉERRO",
         "ESERROR",
         "ESTERREUR"
-      ]
+      ],
+      "excel_pt": "É.ERROS",
+      "excel_es": "ESERROR",
+      "excel_fr": "ESTERREUR"
     },
     {
       "id": "UNIQUE",
@@ -1919,7 +2075,10 @@
       "openoffice_pt": "— (não disponível no OpenOffice)",
       "aliases": [
         "UNIQUE"
-      ]
+      ],
+      "excel_pt": "ÚNICO",
+      "excel_es": "ÚNICOS",
+      "excel_fr": "UNIQUE"
     },
     {
       "id": "FILTER_FUNC",
@@ -1944,7 +2103,10 @@
       "aliases": [
         "FILTER_FUNC",
         "FILTER"
-      ]
+      ],
+      "excel_pt": "FILTRO",
+      "excel_es": "FILTRAR",
+      "excel_fr": "FILTRE"
     },
     {
       "id": "TEXTJOIN",
@@ -1970,7 +2132,10 @@
         "TEXTJOIN",
         "UNIRTEXTO",
         "UNIRTEXTOS"
-      ]
+      ],
+      "excel_pt": "UNIRTEXTO",
+      "excel_es": "UNIRCADENAS",
+      "excel_fr": "JOINTTEXTE"
     },
     {
       "id": "RANDBETWEEN",
@@ -1997,7 +2162,10 @@
         "ALEATÓRIOENTRE",
         "ALEATORIOENTRE",
         "ALEA.ENTRE.BORNES"
-      ]
+      ],
+      "excel_pt": "ALEATÓRIOENTRE",
+      "excel_es": "ALEATORIO.ENTRE",
+      "excel_fr": "ALEA.ENTRE.BORNES"
     },
     {
       "id": "ISFORMULA",
@@ -2024,7 +2192,10 @@
         "ÉFÓRMULA",
         "ESFORMULA",
         "ESTFORMULE"
-      ]
+      ],
+      "excel_pt": "É.FÓRMULA",
+      "excel_es": "ESFORMULA",
+      "excel_fr": "ESTFORMULE"
     },
     {
       "id": "MROUND",
@@ -2051,7 +2222,10 @@
         "MARRED",
         "REDOND.MULT",
         "ARRONDI.AU.MULTIPLE"
-      ]
+      ],
+      "excel_pt": "MARRED",
+      "excel_es": "REDOND.MULT",
+      "excel_fr": "ARRONDI.AU.MULTIPLE"
     },
     {
       "id": "SUBTOTAL",
@@ -2076,7 +2250,10 @@
       "aliases": [
         "SUBTOTAL",
         "SUBTOTAL"
-      ]
+      ],
+      "excel_pt": "SUBTOTAL",
+      "excel_es": "SUBTOTAL",
+      "excel_fr": "SOUS.TOTAL"
     },
     {
       "id": "PROPER",
@@ -2103,7 +2280,10 @@
         "PRI.MAIÚSCULA",
         "NOMPROPIO",
         "NOMPROPRE"
-      ]
+      ],
+      "excel_pt": "PRI.MAIÚSCULA",
+      "excel_es": "NOMPROPIO",
+      "excel_fr": "NOMPROPRE"
     },
     {
       "id": "FORECAST",
@@ -2130,7 +2310,10 @@
         "PREVISÃO",
         "PRONOSTICO",
         "PREVISION"
-      ]
+      ],
+      "excel_pt": "PREVISÃO",
+      "excel_es": "PRONOSTICO",
+      "excel_fr": "PREVISION"
     },
     {
       "id": "AVERAGEIFS",
@@ -2157,7 +2340,10 @@
         "MÉDIA.SES",
         "PROMEDIO.SI.CONJUNTO",
         "MOYENNE.SI.ENS"
-      ]
+      ],
+      "excel_pt": "MÉDIASES",
+      "excel_es": "PROMEDIO.SI.CONJUNTO",
+      "excel_fr": "MOYENNE.SI.ENS"
     },
     {
       "id": "MEDIAN",
@@ -2184,7 +2370,10 @@
         "MED",
         "MEDIANA",
         "MEDIANE"
-      ]
+      ],
+      "excel_pt": "MED",
+      "excel_es": "MEDIANA",
+      "excel_fr": "MEDIANE"
     },
     {
       "id": "BIN2DEC",
@@ -2209,7 +2398,10 @@
       "aliases": [
         "BIN2DEC",
         "BINADEC"
-      ]
+      ],
+      "excel_pt": "BIN2DEC",
+      "excel_es": "BIN.A.DEC",
+      "excel_fr": "BINDEC"
     },
     {
       "id": "DEC2HEX",
@@ -2234,7 +2426,10 @@
       "aliases": [
         "DEC2HEX",
         "DECAHEX"
-      ]
+      ],
+      "excel_pt": "DEC2HEX",
+      "excel_es": "DEC.A.HEX",
+      "excel_fr": "DECHEX"
     },
     {
       "id": "DELTA",
@@ -2258,7 +2453,10 @@
       "openoffice_fr": "DELTA",
       "aliases": [
         "DELTA"
-      ]
+      ],
+      "excel_pt": "DELTA",
+      "excel_es": "DELTA",
+      "excel_fr": "DELTA"
     },
     {
       "id": "GESTEP",
@@ -2283,7 +2481,10 @@
       "aliases": [
         "GESTEP",
         "DEGRAU"
-      ]
+      ],
+      "excel_pt": "GESTEP",
+      "excel_es": "GESTEP",
+      "excel_fr": "GESTEP"
     },
     {
       "id": "ISERR",
@@ -2310,7 +2511,10 @@
         "ÉERR",
         "ESERR",
         "ESTERR"
-      ]
+      ],
+      "excel_pt": "É.ERR",
+      "excel_es": "ESERR",
+      "excel_fr": "ESTERR"
     },
     {
       "id": "ISLOGICAL",
@@ -2337,7 +2541,10 @@
         "ÉLÓGICO",
         "ESLOGICO",
         "ESTLOGIQUE"
-      ]
+      ],
+      "excel_pt": "É.LÓGICO",
+      "excel_es": "ESLOGICO",
+      "excel_fr": "ESTLOGIQUE"
     },
     {
       "id": "ISTEXT",
@@ -2364,7 +2571,10 @@
         "ÉTEXTO",
         "ESTEXTO",
         "ESTTEXTE"
-      ]
+      ],
+      "excel_pt": "É.TEXTO",
+      "excel_es": "ESTEXTO",
+      "excel_fr": "ESTTEXTE"
     },
     {
       "id": "ISNONTEXT",
@@ -2391,7 +2601,10 @@
         "ÉNAOTEXTO",
         "ESNOTEXTO",
         "ESTNONTEXT"
-      ]
+      ],
+      "excel_pt": "É.NÃO.TEXTO",
+      "excel_es": "ESNOTEXTO",
+      "excel_fr": "ESTNONTEXTE"
     },
     {
       "id": "TYPE",
@@ -2416,7 +2629,10 @@
       "aliases": [
         "TYPE",
         "TIPO"
-      ]
+      ],
+      "excel_pt": "TIPO",
+      "excel_es": "TIPO",
+      "excel_fr": "TYPE"
     },
     {
       "id": "NA",
@@ -2443,7 +2659,10 @@
         "NÃO.DISP",
         "NO.DISP",
         "NA"
-      ]
+      ],
+      "excel_pt": "NÃO.DISP",
+      "excel_es": "ND",
+      "excel_fr": "NA"
     },
     {
       "id": "FLOOR",
@@ -2470,7 +2689,10 @@
         "ARRED.PARA.BAIXO",
         "MULTIPLO.INFERIOR",
         "PLANCHER"
-      ]
+      ],
+      "excel_pt": "PISO",
+      "excel_es": "MULTIPLO.INFERIOR",
+      "excel_fr": "PLANCHER"
     },
     {
       "id": "CEILING",
@@ -2497,7 +2719,10 @@
         "TETO",
         "MULTIPLO.SUPERIOR",
         "PLAFOND"
-      ]
+      ],
+      "excel_pt": "TETO",
+      "excel_es": "MULTIPLO.SUPERIOR",
+      "excel_fr": "PLAFOND"
     },
     {
       "id": "NPV",
@@ -2524,7 +2749,10 @@
         "VPL",
         "VNA",
         "VAN"
-      ]
+      ],
+      "excel_pt": "VPL",
+      "excel_es": "VNA",
+      "excel_fr": "VAN"
     },
     {
       "id": "FV",
@@ -2550,7 +2778,10 @@
         "FV",
         "VF",
         "VC"
-      ]
+      ],
+      "excel_pt": "VF",
+      "excel_es": "VF",
+      "excel_fr": "VC"
     },
     {
       "id": "PV",
@@ -2576,7 +2807,10 @@
         "PV",
         "VP",
         "VA"
-      ]
+      ],
+      "excel_pt": "VP",
+      "excel_es": "VA",
+      "excel_fr": "VA"
     },
     {
       "id": "RATE",
@@ -2603,7 +2837,10 @@
         "TAXA",
         "TASA",
         "TAUX"
-      ]
+      ],
+      "excel_pt": "TAXA",
+      "excel_es": "TASA",
+      "excel_fr": "TAUX"
     },
     {
       "id": "NPER",
@@ -2628,7 +2865,10 @@
       "aliases": [
         "NPER",
         "NPM"
-      ]
+      ],
+      "excel_pt": "NPER",
+      "excel_es": "NPER",
+      "excel_fr": "NPM"
     }
   ]
 }
